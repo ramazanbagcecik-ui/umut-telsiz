@@ -11,12 +11,20 @@ img{display:block;max-width:100%}
 .site-header{position:relative;z-index:10;background:#050d1a;color:#fff;border-bottom:1px solid rgba(93,161,255,.2)}
 .header-inner{min-height:88px;display:flex;align-items:center;justify-content:space-between;gap:28px}
 .brand{display:flex;align-items:center;gap:13px;font-size:1.2rem;font-weight:700;letter-spacing:.08em}
-.brand img{width:55px;height:55px;object-fit:contain;filter:drop-shadow(0 0 7px rgba(39,132,255,.7)) drop-shadow(0 0 16px rgba(25,107,255,.35))}
+.brand img{width:82px;height:82px;object-fit:contain;filter:drop-shadow(0 0 7px rgba(39,132,255,.7)) drop-shadow(0 0 16px rgba(25,107,255,.35))}
 .brand b{color:#6bb2ff}
 .main-nav{display:flex;align-items:center;gap:30px}
 .main-nav a{font-size:.92rem;color:#d7e2f1;transition:color .2s}
 .main-nav a:hover,.main-nav a.active{color:#69b1ff}
 .menu-toggle{display:none;background:transparent;color:#fff;border:1px solid #41638a;padding:9px 13px;border-radius:6px;font:inherit}
+
+/* Anasayfa üst alanı: beyaz zemin ve büyütülmüş, mavi ışıklı logo */
+.home-page .site-header{background:#fff;color:#071326;border-bottom:1px solid #e5edf6}
+.home-page .brand{color:#071326}
+.home-page .brand img{width:112px;height:112px;filter:drop-shadow(0 0 10px rgba(20,120,237,.75)) drop-shadow(0 0 24px rgba(20,120,237,.48))}
+.home-page .main-nav a{color:#172b45}
+.home-page .main-nav a:hover,.home-page .main-nav a.active{color:#1478ed}
+.home-page .menu-toggle{color:#071326;border-color:#9db9d8}
 .hero{position:relative;min-height:590px;display:flex;align-items:center;overflow:hidden;background:#061326;color:#fff}
 .hero-image,.hero-shade{position:absolute;inset:0;width:100%;height:100%}
 .hero-image{object-fit:cover;object-position:center 48%}
@@ -46,7 +54,7 @@ img{display:block;max-width:100%}
 .services-preview{background:#edf2f8}
 .service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .service-card{background:#061326;color:#fff;border:1px solid rgba(53,137,226,.65);border-radius:13px;overflow:hidden;box-shadow:0 12px 30px rgba(4,20,42,.12);display:flex;flex-direction:column;min-width:0}
-.service-card>img{width:100%;height:230px;object-fit:contain;background:#fff}
+.service-card>img{width:100%;height:230px;object-fit:contain;background:transparent}
 .service-card-body{padding:22px;display:flex;flex-direction:column;align-items:flex-start;flex:1;background:linear-gradient(160deg,#0d2340,#061326)}
 .service-card h3,.service-card h2{font-size:1.16rem;line-height:1.35;margin:0 0 9px;color:#fff}
 .service-card p{font-size:.91rem;color:#c3d0e1;margin:0 0 20px;flex:1}
@@ -64,7 +72,7 @@ img{display:block;max-width:100%}
 .page-hero h1{font-size:clamp(2.4rem,5vw,3.8rem);margin:0 0 10px;line-height:1.12}
 .page-hero p:last-child{margin:0;color:#c2d2e5;font-size:1.05rem}
 .about-copy{text-align:center}
-.about-logo{width:125px;height:125px;object-fit:contain;margin:0 auto 22px;filter:drop-shadow(0 0 10px rgba(27,119,255,.55)) drop-shadow(0 0 22px rgba(27,119,255,.25))}
+.about-logo{width:min(100%,520px);height:auto;max-height:340px;object-fit:contain;margin:0 auto 22px;filter:drop-shadow(0 0 10px rgba(27,119,255,.55)) drop-shadow(0 0 22px rgba(27,119,255,.25))}
 .about-copy p{color:#5d6d82;font-size:1.03rem}
 .about-copy .button{margin-top:18px}
 .contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}
@@ -82,5 +90,5 @@ img{display:block;max-width:100%}
 .whatsapp-float svg{width:38px;height:38px}
 @keyframes whatsappPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 0 10px rgba(37,211,102,.45)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0),0 0 25px rgba(37,211,102,.65)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 0 10px rgba(37,211,102,.4)}}
 @media(max-width:900px){.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-layout{grid-template-columns:1fr}.hero{min-height:540px}}
-@media(max-width:640px){.container{width:min(100% - 30px,560px)}.header-inner{min-height:76px}.brand{font-size:1rem;gap:9px}.brand img{width:47px;height:47px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#071326;padding:18px 22px 22px;flex-direction:column;align-items:flex-start;gap:17px;border-top:1px solid #203b5d}.main-nav.open{display:flex}.hero{min-height:560px}.hero-image{object-position:58% center}.hero-shade{background:linear-gradient(90deg,rgba(3,10,22,.82),rgba(3,10,22,.45)),linear-gradient(0deg,rgba(3,10,22,.32),transparent)}.hero-content{padding-block:78px}.hero-actions{flex-direction:column;align-items:stretch;max-width:320px}.section-space{padding:62px 0}.service-grid{grid-template-columns:1fr;gap:18px}.service-card>img{height:220px}.service-card-body{padding:20px}.page-hero{padding:60px 0}.contact-panel,.contact-form{padding:24px}.whatsapp-float{width:58px;height:58px;right:17px;bottom:17px}.whatsapp-float svg{width:34px;height:34px}}
+@media(max-width:640px){.container{width:min(100% - 30px,560px)}.header-inner{min-height:76px}.brand{font-size:1rem;gap:9px}.brand img{width:58px;height:58px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#071326;padding:18px 22px 22px;flex-direction:column;align-items:flex-start;gap:17px;border-top:1px solid #203b5d}.main-nav.open{display:flex}.hero{min-height:560px}.hero-image{object-position:58% center}.hero-shade{background:linear-gradient(90deg,rgba(3,10,22,.82),rgba(3,10,22,.45)),linear-gradient(0deg,rgba(3,10,22,.32),transparent)}.hero-content{padding-block:78px}.hero-actions{flex-direction:column;align-items:stretch;max-width:320px}.section-space{padding:62px 0}.service-grid{grid-template-columns:1fr;gap:18px}.service-card>img{height:220px}.service-card-body{padding:20px}.page-hero{padding:60px 0}.contact-panel,.contact-form{padding:24px}.whatsapp-float{width:58px;height:58px;right:17px;bottom:17px}.whatsapp-float svg{width:34px;height:34px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
