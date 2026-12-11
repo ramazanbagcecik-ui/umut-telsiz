@@ -96,6 +96,10 @@
       .why-us-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 600px) {
+      /* Mobilde tüm kartlarda önce görsel, ardından açıklama gösterilir. */
+      .why-us-card-reverse .why-us-card-body { order: 1; }
+      .why-us-card-reverse > img { order: 0; }
+
       .why-us-grid { grid-template-columns: 1fr; gap: 18px; }
       .why-us-card > img,
       .why-us-card-reverse > img { height: 200px; }
@@ -271,7 +275,7 @@
       <div class="section-heading">
         <img src="images/umut-telsiz-amblem.png" alt="UMUT TELSİZ amblemi" width="76" height="76" style="display:block;width:76px;height:76px;object-fit:contain;margin:0 auto 18px;">
         <h2>Neden Bizi Tercih Etmelisiniz?</h2>
-        <p class="why-us-intro why-us-emphasis">Etkinliklerden çalışma sahalarına kadar iletişim ve güvenlik ihtiyaçlarınız için doğru ekipmanı seçmenize yardımcı oluyoruz. Telsizden interkoma, metal dedektörden bariyer çözümlerine kadar kiralama seçeneklerimizi ihtiyacınıza göre değerlendirebilirsiniz.</p>
+        <p class="why-us-intro why-us-emphasis">Etkinlik ve çalışma sahaları için telsiz, interkom, metal dedektör ve bariyer kiralama çözümleri sunuyoruz.</p>
       </div>
       <div class="why-us-grid">
         <article class="why-us-card">
