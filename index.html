@@ -104,31 +104,29 @@
       .why-us-card-body p { font-size: .88rem; }
     }
 
-    /* Neden Bizi Tercih Etmelisiniz? paragrafını ortala ve altına mavi fırça izi ekle */
+    /* Neden Bizi Tercih Etmelisiniz? paragrafı: ortalı mavi kutu */
     .why-us .section-heading p.why-us-intro {
-      position: relative;
       display: block;
       box-sizing: border-box;
       width: 100%;
       max-width: 760px;
       margin: 0 auto 38px !important;
-      padding: 0 12px 22px;
+      padding: 18px 24px;
+      border-radius: 12px;
+      background: #1769aa;
+      color: #ffffff !important;
       text-align: center !important;
       font-size: .96rem;
+      font-weight: 600;
       line-height: 1.7;
+      text-shadow: none;
+      box-shadow: 0 5px 16px rgba(23, 105, 170, .18);
     }
-    .why-us .section-heading p.why-us-intro::after {
-      content: "";
-      position: absolute;
-      left: 50%;
-      bottom: 2px;
-      display: block;
-      width: 132px;
-      height: 11px;
-      transform: translateX(-50%) rotate(-2deg);
-      background: #1769aa;
-      opacity: .9;
-      clip-path: polygon(0 42%, 8% 18%, 19% 34%, 29% 8%, 41% 31%, 53% 0, 65% 27%, 77% 10%, 91% 29%, 100% 18%, 96% 67%, 84% 55%, 72% 91%, 58% 63%, 44% 100%, 31% 65%, 17% 86%, 5% 65%);
+    @media (max-width: 600px) {
+      .why-us .section-heading p.why-us-intro {
+        padding: 15px 17px;
+        font-size: .9rem;
+      }
     }
   </style>
 
