@@ -6,7 +6,42 @@
 @media (max-width: 900px) { .header-call-button { margin-left: 8px; } }
 @media (max-width: 700px) { .header-call-button { margin-left: auto; } }
 </style>
-<main><section class="page-hero"><div class="container"><p class="eyebrow">BİZE ULAŞIN</p><h1>İletişim</h1><p>Kiralama talepleriniz ve bilgi almak istediğiniz konular için bize ulaşın.</p></div></section>
+<main><style>
+/* Yalnızca İletişim sayfasının üst başlık alanı */
+.page-hero.contact-page-hero {
+  padding: 38px 0 40px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(circle at 82% 22%, rgba(89, 190, 255, .34) 0 7%, transparent 7.5%),
+    radial-gradient(circle at 92% 82%, rgba(255, 255, 255, .13) 0 12%, transparent 12.5%),
+    linear-gradient(115deg, #071a31 0%, #0b4f8d 54%, #087fc4 100%);
+}
+.page-hero.contact-page-hero::before,
+.page-hero.contact-page-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border: 1px solid rgba(255, 255, 255, .18);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.page-hero.contact-page-hero::before {
+  width: 340px; height: 340px; right: 7%; top: -235px;
+  box-shadow: 0 0 0 24px rgba(255,255,255,.035), 0 0 0 50px rgba(255,255,255,.025);
+}
+.page-hero.contact-page-hero::after {
+  width: 210px; height: 210px; right: 24%; bottom: -175px;
+  box-shadow: 0 0 0 22px rgba(255,255,255,.035), 0 0 0 44px rgba(255,255,255,.025);
+}
+.contact-page-hero h1,
+.contact-page-hero .container > p { color: #fff; }
+.contact-page-hero h1::after { background: linear-gradient(90deg, #55c7ff, #fff); }
+@media (max-width: 700px) {
+  .page-hero.contact-page-hero { padding: 24px 0 20px; }
+}
+</style><section class="page-hero contact-page-hero"><div class="container"><p class="eyebrow">BİZE ULAŞIN</p><h1>İletişim</h1><p>Kiralama talepleriniz ve bilgi almak istediğiniz konular için bize ulaşın.</p></div></section>
 <section class="section-space"><div class="container contact-layout"><div class="contact-panel"><img src="images/umut-telsiz-full-logo.png" alt="UMUT TELSİZ firma logosu" style="display:block;width:150px;max-width:45%;height:auto;object-fit:contain;margin:0 0 16px;"><h2>Bizimle İletişime Geçin</h2><p>Telefonla arayabilir veya WhatsApp üzerinden kiralama talebinizi iletebilirsiniz.</p><a class="contact-number" href="tel:+905449538815">0544 953 88 15</a><div class="contact-actions"><a class="button button-call glow-blue" href="tel:+905449538815">HEMEN ARA</a><a class="button button-whatsapp" href="https://wa.me/905449538815?text=Merhaba%2C%20UMUT%20TELS%C4%B0Z%20hizmetleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WHATSAPP'TAN YAZIN</a></div></div>
 <form class="contact-form" id="contact-form"><h2>Mesaj Gönderin</h2><label for="name">Adınız</label><input id="name" name="name" type="text" autocomplete="name" required><label for="service">İlgilendiğiniz hizmet</label><select id="service" name="service" required><option value="">Hizmet seçin</option><option>Telsiz Kiralama</option><option>Hollyland İnterkom Kiralama</option><option>Kapı Tipi Metal Dedektör</option><option>El Tipi Metal Dedektör</option><option>Şerit Bariyer Kiralama</option><option>Akordiyon Bariyer Kiralama</option><option>Diğer</option></select><label for="message">Mesajınız</label><textarea id="message" name="message" rows="5" required></textarea><button class="button button-small" type="submit">WHATSAPP İLE GÖNDER</button><p class="form-note">Form gönderildiğinde WhatsApp sohbeti açılır; mesajı WhatsApp üzerinden siz gönderirsiniz.</p></form></div></section></main>
 <footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="index.html">UMUT TELSİZ</a><p>İstanbul'da telsiz ve güvenlik ekipmanları kiralama hizmetleri.</p><div class="footer-links"><a href="hizmetler.html">Hizmetlerimiz</a><a href="hakkimizda.html">Hakkımızda</a><a href="iletisim.html">İletişim</a></div><small>© <span class="year"></span> UMUT TELSİZ. Tüm hakları saklıdır.</small></div></footer>
