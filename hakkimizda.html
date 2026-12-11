@@ -3,8 +3,43 @@
 <body><header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><img src="images/umut-telsiz-full-logo.png" alt="UMUT TELSİZ logosu"></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">MENÜ</button><nav class="main-nav" id="main-nav"><a href="index.html">Anasayfa</a><a href="hizmetler.html">Hizmetlerimiz</a><a class="active" href="hakkimizda.html">Hakkımızda</a><a href="iletisim.html">İletişim</a></nav></div></header>
 <main>
 <style>
-/* Yalnızca Hakkımızda sayfasına ait yerleşim düzenlemeleri */
-.page-hero.about-page-hero { padding: 28px 0 30px; }
+/* Yalnızca Hakkımızda sayfasına ait yerleşim ve renk düzenlemeleri */
+.page-hero.about-page-hero {
+  padding: 38px 0 40px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(circle at 82% 22%, rgba(89, 190, 255, .34) 0 7%, transparent 7.5%),
+    radial-gradient(circle at 92% 82%, rgba(255, 255, 255, .13) 0 12%, transparent 12.5%),
+    linear-gradient(115deg, #071a31 0%, #0b4f8d 54%, #087fc4 100%);
+}
+.page-hero.about-page-hero::before,
+.page-hero.about-page-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border: 1px solid rgba(255, 255, 255, .18);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.page-hero.about-page-hero::before {
+  width: 340px;
+  height: 340px;
+  right: 7%;
+  top: -235px;
+  box-shadow: 0 0 0 24px rgba(255,255,255,.035), 0 0 0 50px rgba(255,255,255,.025);
+}
+.page-hero.about-page-hero::after {
+  width: 210px;
+  height: 210px;
+  right: 24%;
+  bottom: -175px;
+  box-shadow: 0 0 0 22px rgba(255,255,255,.035), 0 0 0 44px rgba(255,255,255,.025);
+}
+.about-page-hero h1,
+.about-page-hero .about-hero-copy > p { color: #fff; }
+.about-page-hero h1::after { background: linear-gradient(90deg, #55c7ff, #fff); }
 .about-page-hero .container {
   display: grid;
   grid-template-columns: 1fr;
