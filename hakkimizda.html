@@ -28,7 +28,39 @@
   object-fit: contain;
   margin: 0 auto 16px;
 }
-.about-copy p { margin-top: 0; margin-bottom: 16px; }
+.about-copy p {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #24364b;
+  font-size: 1.04rem;
+  font-weight: 600;
+  line-height: 1.9;
+  letter-spacing: 0.005em;
+}
+.about-page-hero .about-hero-copy > p {
+  color: #1d3552;
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.65;
+}
+.about-copy h2 {
+  color: #123f70;
+  font-weight: 800;
+  margin-top: 30px;
+  margin-bottom: 14px;
+}
+@media (max-width: 700px) {
+  .about-copy p {
+    font-size: .98rem;
+    line-height: 1.8;
+    font-weight: 600;
+    margin-bottom: 17px;
+  }
+  .about-page-hero .about-hero-copy > p {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+}
 @media (max-width: 700px) {
   .page-hero.about-page-hero { padding: 24px 0 20px; }
   .about-page-hero .container {
