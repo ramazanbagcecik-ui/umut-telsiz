@@ -7,12 +7,13 @@
   <meta name="theme-color" content="#071326">
   <title>UMUT TELSİZ | Telsiz ve Güvenlik Ekipmanları Kiralama</title>
   <link rel="preload" as="image" href="images/anasayfa-guvenlik.webp" fetchpriority="high">
-  <link rel="stylesheet" href="style.css">\n  <style>
+  <link rel="stylesheet" href="style.css">
+  <style>
     /* Ana sayfa başlık ve tercih nedenleri bölümü */
     .home-hero-title {
       max-width: 900px;
       margin: 0 0 18px;
-      font-size: clamp(2rem, 4.2vw, 3.65rem);
+      font-size: clamp(1.65rem, 3.1vw, 2.65rem);
       line-height: 1.12;
       letter-spacing: -0.035em;
       font-weight: 800;
@@ -41,6 +42,11 @@
     .why-us-card-reverse img { order: 1; }
     @media (max-width: 640px) {
       .home-hero-title { max-width: 100%; }
+    }
+
+    @media (max-width: 640px) {
+      .home-hero-title { font-size: clamp(1.42rem, 6vw, 1.82rem); line-height: 1.16; max-width: 95%; }
+      .home-hero-copy { font-size: .9rem; line-height: 1.5; }
     }
   </style>
 
