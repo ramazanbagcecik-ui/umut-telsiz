@@ -8,12 +8,48 @@
 </head>
 <body>
 <header class="site-header"><div class="container header-inner">
-  <a class="brand" href="index.html"><img src="images/umut-telsiz-full-logo.png" alt="UMUT TELSİZ logosu"></a>
+  <a class="brand" href="index.html"><img src="images/logo-umut-telsiz.png" alt="UMUT TELSİZ logosu"><span>UMUT <b>TELSİZ</b></span></a>
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">MENÜ</button>
   <nav class="main-nav" id="main-nav"><a href="index.html">Anasayfa</a><a class="active" href="hizmetler.html">Hizmetlerimiz</a><a href="hakkimizda.html">Hakkımızda</a><a href="iletisim.html">İletişim</a></nav>
 </div></header>
 <main>
-  <section class="page-hero"><div class="container"><p class="eyebrow"></p><h1>Hizmetlerimiz</h1><p><strong><Organizasyon ve güvenlik ihtiyaçlarınız için kiralama çözümlerimizi inceleyin.</strong></p></div></section>
+<style>
+/* Yalnızca Hizmetlerimiz başlık alanına uygulanan renk düzeni */
+.page-hero.services-page-hero {
+  padding: 38px 0 40px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(circle at 82% 22%, rgba(89, 190, 255, .34) 0 7%, transparent 7.5%),
+    radial-gradient(circle at 92% 82%, rgba(255, 255, 255, .13) 0 12%, transparent 12.5%),
+    linear-gradient(115deg, #071a31 0%, #0b4f8d 54%, #087fc4 100%);
+}
+.page-hero.services-page-hero::before,
+.page-hero.services-page-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border: 1px solid rgba(255, 255, 255, .18);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.page-hero.services-page-hero::before {
+  width: 340px; height: 340px; right: 7%; top: -235px;
+  box-shadow: 0 0 0 24px rgba(255,255,255,.035), 0 0 0 50px rgba(255,255,255,.025);
+}
+.page-hero.services-page-hero::after {
+  width: 210px; height: 210px; right: 24%; bottom: -175px;
+  box-shadow: 0 0 0 22px rgba(255,255,255,.035), 0 0 0 44px rgba(255,255,255,.025);
+}
+.services-page-hero h1,
+.services-page-hero .container > p { color: #fff; }
+.services-page-hero h1::after { background: linear-gradient(90deg, #55c7ff, #fff); }
+@media (max-width: 700px) {
+  .page-hero.services-page-hero { padding: 24px 0 20px; }
+}
+</style>
+  <section class="page-hero services-page-hero"><div class="container"><p class="eyebrow">UMUT TELSİZ</p><h1>Hizmetlerimiz</h1><p>Organizasyon ve güvenlik ihtiyaçlarınız için kiralama çözümlerimizi inceleyin.</p></div></section>
   <section class="section-space"><div class="container"><div class="service-grid">
     <article class="service-card"><img src="images/telsiz-kiralama.webp" alt="Kiralama için hazırlanmış el telsizleri" loading="lazy"><div class="service-card-body"><h2>Telsiz Kiralama</h2><p>Farklı model ve adetlerde telsiz kiralama seçenekleri.</p><a class="button button-small" href="https://wa.me/905449538815?text=Merhaba%2C%20telsiz%20kiralama%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">HEMEN KİRALA</a></div></article>
     <article class="service-card"><img src="images/hollyland-interkom.webp" alt="Hollyland interkom sistemi" loading="lazy"><div class="service-card-body"><h2>Hollyland İnterkom Kiralama</h2><p>Ekipler arası kablosuz iletişim için interkom çözümleri.</p><a class="button button-small" href="https://wa.me/905449538815?text=Merhaba%2C%20Hollyland%20interkom%20kiralama%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">HEMEN KİRALA</a></div></article>
