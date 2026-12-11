@@ -104,6 +104,38 @@
       .why-us-card-body p { font-size: .88rem; }
     }
 
+    /* Kart açıklamaları: mobilde düzgün satır kırılımı ve okunabilir genişlik */
+    .why-us-card-body {
+      box-sizing: border-box;
+      width: 100%;
+      min-width: 0;
+    }
+    .why-us-card-body p {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      margin: 0;
+      white-space: normal;
+      word-break: normal;
+      overflow-wrap: break-word;
+      hyphens: none;
+      font-size: .94rem;
+      line-height: 1.65;
+      letter-spacing: normal;
+    }
+    @media (max-width: 600px) {
+      .why-us-card-body { padding: 17px 18px 19px; }
+      .why-us-card-body h3 {
+        margin: 0 0 8px;
+        font-size: 1.02rem;
+        line-height: 1.35;
+      }
+      .why-us-card-body p {
+        font-size: .93rem;
+        line-height: 1.65;
+      }
+    }
+
     /* Neden Bizi Tercih Etmelisiniz? paragrafı: ortalı mavi kutu */
     .why-us .section-heading p.why-us-intro {
       display: block;
@@ -247,13 +279,13 @@
           <img src="images/neden-stadyum-guvenlik.webp" alt="Stadyum etkinliğinde telsizle koordinasyon sağlayan güvenlik görevlisi" loading="lazy">
           <div class="why-us-card-body">
             <h3>Etkinliklerde Kesintisiz Koordinasyon</h3>
-            <p>Stadyum, konser ve kalabalık organizasyonlarda ekipler arasındaki iletişim, düzenli işleyişin önemli parçalarından biridir. Telsiz ve interkom kiralama seçeneklerimizle saha ekiplerinin koordinasyon ihtiyacına yönelik çözümler sunuyoruz.</p>
+            <p>Stadyum ve konserlerde ekipler arası iletişimi telsiz ve interkom çözümleriyle kolaylaştırıyoruz.</p>
           </div>
         </article>
         <article class="why-us-card why-us-card-reverse">
           <div class="why-us-card-body">
             <h3>Farklı Çalışma Alanlarına Uygun Ekipman</h3>
-            <p>İnşaat sahaları ve farklı operasyon alanlarında iletişim ve alan güvenliği ihtiyaçları değişebilir. Telsiz, interkom, metal dedektör ve bariyer kiralama seçeneklerimizle projenizin ihtiyacına uygun ekipmanı belirlemenize yardımcı oluyoruz.</p>
+            <p>İnşaat ve çalışma sahaları için telsiz, interkom ve güvenlik ekipmanı kiralama seçenekleri sunuyoruz.</p>
           </div>
           <img src="images/neden-insaat-guvenlik.webp" alt="Gün batımında telsiz kullanan görevli ve inşaat çalışma sahası" loading="lazy">
         </article>
@@ -261,7 +293,7 @@
           <img src="images/festival-guvenlik.webp" alt="Konser alanında kulaklıklı iletişim sistemi kullanan güvenlik görevlisi" loading="lazy">
           <div class="why-us-card-body">
             <h3>Festival ve Konserlerde Güvenlik</h3>
-            <p>Kalabalık etkinliklerde güvenlik ekiplerinin hızlı ve koordineli iletişim kurması önemlidir. Telsiz ve interkom kiralama çözümlerimizle organizasyon alanındaki ekiplerin iletişim ihtiyaçlarına destek oluyoruz.</p>
+            <p>Festival ve kalabalık organizasyonlarda güvenlik ekiplerinin koordinasyonunu destekleyen iletişim çözümleri sağlıyoruz.</p>
           </div>
         </article>
       </div>
