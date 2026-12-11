@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UMUT TELSİZ; İstanbul'da telsiz, Hollyland interkom, metal dedektör ve bariyer kiralama hizmetleri sunar.">
+  <meta name="theme-color" content="#071326">
+  <title>UMUT TELSİZ | Telsiz ve Güvenlik Ekipmanları Kiralama</title>
+  <link rel="preload" as="image" href="images/anasayfa-guvenlik.webp" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Ana sayfa başlık ve tercih nedenleri bölümü */
+    .home-hero-title {
+      max-width: 900px;
+      margin: 0 0 18px;
+      font-size: clamp(1.65rem, 3.1vw, 2.65rem);
+      line-height: 1.12;
+      letter-spacing: -0.035em;
+      font-weight: 800;
+      text-wrap: balance;
+      text-shadow: 0 3px 12px rgba(0, 0, 0, .78);
+    }
+    .home-hero-copy {
+      max-width: 760px;
+      font-size: clamp(1rem, 1.5vw, 1.2rem);
+      line-height: 1.65;
+      font-weight: 600;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, .9);
+    }
+    .why-us-emphasis,
+    .why-us-card-body p {
+      color: #17202b;
+      font-weight: 700;
+      line-height: 1.8;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, .22);
+    }
+    .why-us-card-reverse {
+      display: flex;
+      flex-direction: column;
+    }
+    .why-us-card-reverse .why-us-card-body { order: 0; }
+    .why-us-card-reverse img { order: 1; }
+    @media (max-width: 640px) {
+      .home-hero-title { max-width: 100%; }
+    }
+
+    @media (max-width: 640px) {
+      .home-hero-title { font-size: clamp(1.42rem, 6vw, 1.82rem); line-height: 1.16; max-width: 95%; }
+      .home-hero-copy { font-size: .9rem; line-height: 1.5; }
+    }
+
+    /* Neden bizi tercih etmelisiniz? - daha kompakt kartlar */
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+      align-items: stretch;
+    }
+    .why-us-card,
+    .why-us-card-reverse {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      overflow: hidden;
+    }
+    .why-us-card > img,
+    .why-us-card-reverse > img {
+      display: block;
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      order: 0;
+    }
+    .why-us-card-body {
+      padding: 18px;
+    }
+    .why-us-card-body h3 {
+      font-size: 1.08rem;
+      line-height: 1.35;
+      margin-bottom: 10px;
+    }
+    .why-us-card-body p {
+      font-size: .9rem;
+      line-height: 1.6;
+      font-weight: 500;
+      text-shadow: none;
+    }
+    .why-us-intro {
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: .96rem;
+      line-height: 1.65;
+      text-align: center;
+    }
+    @media (max-width: 900px) {
+      .why-us-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .why-us-grid { grid-template-columns: 1fr; gap: 18px; }
+      .why-us-card > img,
+      .why-us-card-reverse > img { height: 200px; }
+      .why-us-card-body { padding: 16px; }
+      .why-us-card-body h3 { font-size: 1rem; }
+      .why-us-card-body p { font-size: .88rem; }
+    }
+
+    /* Tercih nedenleri giriş paragrafı ve fırça izi */
+    .why-us .section-heading .why-us-intro {
+      position: relative;
+      display: block;
+      width: min(100%, 760px);
+      margin: 0 auto 34px;
+      text-align: center !important;
+      font-size: .94rem;
+      line-height: 1.65;
+      padding-bottom: 18px;
+    }
+    .why-us .section-heading .why-us-intro::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      width: 112px;
+      height: 7px;
+      transform: translateX(-50%) rotate(-2deg);
+      border-radius: 70% 35% 65% 30%;
+      background: linear-gradient(90deg, transparent 0%, #1769aa 12%, #1769aa 82%, transparent 100%);
+      opacity: .82;
+      clip-path: polygon(0 35%, 12% 12%, 30% 28%, 48% 0, 68% 25%, 88% 8%, 100% 42%, 92% 75%, 72% 62%, 52% 100%, 34% 68%, 15% 88%);
+    }
+  </style>
+
+</head>
+<body class="home-page">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="UMUT TELSİZ Anasayfa">
+      <img src="images/umut-telsiz-full-logo.png" alt="UMUT TELSİZ logosu">
+      
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">MENÜ</button>
+    <nav class="main-nav" id="main-nav">
+      <a class="active" href="index.html">Anasayfa</a>
+      <a href="hizmetler.html">Hizmetlerimiz</a>
+      <a href="hakkimizda.html">Hakkımızda</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <img class="hero-image" src="images/anasayfa-guvenlik.webp" alt="Etkinlik girişinde telsizle iletişim kuran güvenlik görevlisi ve metal dedektör kontrol alanı" fetchpriority="high">
+    <div class="hero-shade"></div>
+    <div class="container hero-content">
+      <p class="eyebrow">İSTANBUL • KİRALAMA HİZMETLERİ</p>
+      <h1 class="home-hero-title">İstanbul’da Telsiz ve Güvenlik Ekipmanı Kiralama</h1>
+      <p class="hero-copy home-hero-copy">Etkinlikler, organizasyonlar ve çalışma sahaları için telsiz, interkom, metal dedektör ve bariyer kiralama çözümleri.</p>
+      <div class="hero-actions">
+        <a class="button button-call glow-blue" href="tel:+905449538815">HEMEN ARA</a>
+        <a class="button button-outline" href="hizmetler.html">HİZMETLERİMİZİ İNCELE</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="why-us section-space">
+    <div class="container">
+      <div class="section-heading">
+        <img src="images/umut-telsiz-amblem.png" alt="UMUT TELSİZ amblemi" width="76" height="76" style="display:block;width:76px;height:76px;object-fit:contain;margin:0 auto 18px;">
+        <h2>Neden Bizi Tercih Etmelisiniz?</h2>
+        <p class="why-us-intro why-us-emphasis">Etkinliklerden çalışma sahalarına kadar iletişim ve güvenlik ihtiyaçlarınız için doğru ekipmanı seçmenize yardımcı oluyoruz. Telsizden interkoma, metal dedektörden bariyer çözümlerine kadar kiralama seçeneklerimizi ihtiyacınıza göre değerlendirebilirsiniz.</p>
+      </div>
+      <div class="why-us-grid">
+        <article class="why-us-card">
+          <img src="images/neden-stadyum-guvenlik.webp" alt="Stadyum etkinliğinde telsizle koordinasyon sağlayan güvenlik görevlisi" loading="lazy">
+          <div class="why-us-card-body">
+            <h3>Etkinliklerde Kesintisiz Koordinasyon</h3>
+            <p>Stadyum, konser ve kalabalık organizasyonlarda ekipler arasındaki iletişim, düzenli işleyişin önemli parçalarından biridir. Telsiz ve interkom kiralama seçeneklerimizle saha ekiplerinin koordinasyon ihtiyacına yönelik çözümler sunuyoruz.</p>
+          </div>
+        </article>
+        <article class="why-us-card why-us-card-reverse">
+          <div class="why-us-card-body">
+            <h3>Farklı Çalışma Alanlarına Uygun Ekipman</h3>
+            <p>İnşaat sahaları ve farklı operasyon alanlarında iletişim ve alan güvenliği ihtiyaçları değişebilir. Telsiz, interkom, metal dedektör ve bariyer kiralama seçeneklerimizle projenizin ihtiyacına uygun ekipmanı belirlemenize yardımcı oluyoruz.</p>
+          </div>
+          <img src="images/neden-insaat-guvenlik.webp" alt="Gün batımında telsiz kullanan görevli ve inşaat çalışma sahası" loading="lazy">
+        </article>
+        <article class="why-us-card">
+          <img src="images/festival-guvenlik.webp" alt="Konser alanında kulaklıklı iletişim sistemi kullanan güvenlik görevlisi" loading="lazy">
+          <div class="why-us-card-body">
+            <h3>Festival ve Konserlerde Güvenlik</h3>
+            <p>Kalabalık etkinliklerde güvenlik ekiplerinin hızlı ve koordineli iletişim kurması önemlidir. Telsiz ve interkom kiralama çözümlerimizle organizasyon alanındaki ekiplerin iletişim ihtiyaçlarına destek oluyoruz.</p>
+          </div>
+        </article>
+      </div>
+      <div class="center section-bottom"><a class="button button-outline-dark" href="hizmetler.html">KİRALAMA HİZMETLERİMİZİ İNCELEYİN</a></div>
+    </div>
+  </section>
+
+  <section class="references section-space">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow blue-text">BİZİ TERCİH EDENLER</p>
+        <h2>Referanslarımız</h2>
+      </div>
+      <!-- Firma logoları kullanıcı tarafından daha sonra eklenecek. Şimdilik boş bırakıldı. -->
+      <div class="reference-logos" aria-label="Referans firma logoları daha sonra eklenecek"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a class="footer-brand" href="index.html">UMUT TELSİZ</a>
+    <p>İstanbul'da telsiz ve güvenlik ekipmanları kiralama hizmetleri.</p>
+    <div class="footer-links"><a href="hizmetler.html">Hizmetlerimiz</a><a href="hakkimizda.html">Hakkımızda</a><a href="iletisim.html">İletişim</a></div>
+    <small>© <span class="year"></span> UMUT TELSİZ. Tüm hakları saklıdır.</small>
+  </div>
+</footer>
+<a class="whatsapp-float" href="https://wa.me/905449538815?text=Merhaba%2C%20UMUT%20TELS%C4%B0Z%20hizmetleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp üzerinden UMUT TELSİZ'e ulaşın">
+  <svg viewBox="0 0 32 32" role="img" aria-label="WhatsApp"><path fill="currentColor" d="M16.02 3.2A12.7 12.7 0 0 0 5.1 22.38L3.3 28.9l6.68-1.75A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-1.98 0-3.92-.53-5.62-1.54l-.4-.24-3.96 1.04 1.06-3.86-.26-.4a10.48 10.48 0 1 1 9.18 5Zm5.76-7.85c-.32-.16-1.9-.94-2.2-1.05-.3-.1-.52-.16-.74.16-.22.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.86-1.61-1.92-1.8-2.24-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.1-.21.05-.4-.03-.56-.08-.16-.74-1.78-1.01-2.44-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.4-.3.32-1.14 1.11-1.14 2.71s1.17 3.14 1.33 3.35c.16.21 2.3 3.51 5.57 4.92.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.9-.78 2.17-1.54.27-.75.27-1.4.19-1.54-.08-.14-.3-.22-.62-.38Z"/></svg>
+</a>
+<script src="script.js" defer></script>
+</body>
+</html>
