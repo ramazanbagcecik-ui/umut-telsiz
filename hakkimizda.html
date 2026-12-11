@@ -1,8 +1,61 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="UMUT TELSİZ hakkında bilgi alın. İstanbul'da telsiz ve güvenlik ekipmanları kiralama hizmetleri."><meta name="theme-color" content="#071326"><title>Hakkımızda | UMUT TELSİZ</title><link rel="stylesheet" href="style.css"></head>
 <body><header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><img src="images/umut-telsiz-full-logo.png" alt="UMUT TELSİZ logosu"></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">MENÜ</button><nav class="main-nav" id="main-nav"><a href="index.html">Anasayfa</a><a href="hizmetler.html">Hizmetlerimiz</a><a class="active" href="hakkimizda.html">Hakkımızda</a><a href="iletisim.html">İletişim</a></nav></div></header>
-<main><section class="page-hero"><div class="container"><h1>Hakkımızda</h1><p>İletişim ve güvenlik ekipmanları kiralama çözümleri.</p></div></section>
-<section class="section-space"><div class="container narrow about-copy"><img class="about-logo" src="images/umut-telsiz-full-logo.png" alt="UMUT TELSİZ logosu"><p>UMUT TELSİZ olarak İstanbul'da etkinlik, organizasyon ve farklı çalışma alanlarının haberleşme ve güvenlik ekipmanı ihtiyaçlarına yönelik kiralama çözümleri sunuyoruz. Amacımız, ihtiyaç duyulan ekipmanın doğru şekilde belirlenmesine yardımcı olmak ve kiralama sürecini kolay, anlaşılır ve ulaşılabilir hâle getirmektir.</p>
+<main>
+<style>
+/* Yalnızca Hakkımızda sayfasına ait yerleşim düzenlemeleri */
+.page-hero.about-page-hero { padding: 28px 0 30px; }
+.about-page-hero .container {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 48%);
+  align-items: center;
+  gap: 34px;
+}
+.about-page-hero .about-hero-copy { min-width: 0; }
+.about-page-hero h1 { margin-top: 0; }
+.about-page-hero .about-hero-image {
+  display: block;
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+}
+.about-content-section { padding-top: 30px; }
+.about-copy { text-align: center; }
+.about-copy .about-small-logo {
+  display: block;
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+  margin: 0 auto 16px;
+}
+.about-copy p { margin-top: 0; margin-bottom: 16px; }
+@media (max-width: 700px) {
+  .page-hero.about-page-hero { padding: 24px 0 20px; }
+  .about-page-hero .container {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    text-align: center;
+  }
+  .about-page-hero h1::after { margin-left: auto; margin-right: auto; }
+  .about-page-hero .about-hero-image {
+    width: min(100%, 480px);
+    max-height: 210px;
+    margin: 0 auto;
+  }
+  .about-content-section { padding-top: 22px; }
+  .about-copy .about-small-logo { width: 70px; height: 70px; margin-bottom: 12px; }
+}
+</style>
+<section class="page-hero about-page-hero">
+  <div class="container">
+    <div class="about-hero-copy">
+      <h1>Hakkımızda</h1>
+      <p>İletişim ve güvenlik ekipmanları kiralama çözümleri.</p>
+    </div>
+    <img class="about-hero-image" src="images/hakkimizda-telsiz.webp" alt="UMUT TELSİZ haberleşme ekipmanları ve telsizler">
+  </div>
+</section>
+<section class="section-space about-content-section"><div class="container narrow about-copy"><img class="about-small-logo" src="images/umut-amblem-yeni.webp" alt="UMUT TELSİZ U amblemi"><p>UMUT TELSİZ olarak İstanbul'da etkinlik, organizasyon ve farklı çalışma alanlarının haberleşme ve güvenlik ekipmanı ihtiyaçlarına yönelik kiralama çözümleri sunuyoruz. Amacımız, ihtiyaç duyulan ekipmanın doğru şekilde belirlenmesine yardımcı olmak ve kiralama sürecini kolay, anlaşılır ve ulaşılabilir hâle getirmektir.</p>
 <p>Hizmet seçeneklerimiz arasında telsiz kiralama, Hollyland interkom kiralama, kapı tipi ve el tipi metal dedektörler ile şerit ve akordiyon bariyer çözümleri bulunmaktadır. Bu ekipmanlar; etkinlik alanlarında ekipler arası iletişim, giriş kontrolü, alan düzeni ve çalışma sahalarındaki koordinasyon gibi farklı ihtiyaçlara yönelik kullanılabilir.</p>
 <h2>İhtiyaca Uygun Çözümler</h2>
 <p>Her organizasyonun kapsamı, kullanım süresi ve ekipman ihtiyacı farklıdır. Bu nedenle kiralama talebinizi değerlendirirken kullanım alanı, ihtiyaç duyulan ürün ve adet gibi ayrıntıları birlikte netleştirmeyi önemsiyoruz. Böylece ihtiyacınıza uygun seçenekler hakkında daha sağlıklı bilgi alabilirsiniz.</p>
