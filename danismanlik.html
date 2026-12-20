@@ -15,17 +15,20 @@
     .consulting-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:38px;align-items:start}
     .consulting-copy h2{font-size:clamp(1.5rem,3vw,2rem);color:#10243b;margin:0 0 14px}
     .consulting-copy h3{font-size:1.12rem;color:#123b60;margin:26px 0 8px}
-    .consulting-copy p{color:#5f7085;line-height:1.8}
-    .consulting-photo{margin:0;background:#fff;border:1px solid #e1e8ef;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(13,39,70,.09)}
+    .consulting-copy p{color:#40536a;line-height:1.8;font-weight:600}
+    .consulting-photo{margin:0 auto;background:#fff;border:1px solid #e1e8ef;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(13,39,70,.09);max-width:520px}
     .consulting-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-    .consulting-photo figcaption{padding:13px 16px;color:#68788c;font-size:.82rem}
+    .consulting-photo figcaption{padding:13px 16px;color:#52647a;font-size:.86rem;font-weight:600}
     .consulting-points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
     .consulting-point{padding:20px;border:1px solid #e0e7ef;border-radius:12px;background:#fff}
     .consulting-point h3{margin:0 0 8px;color:#123b60;font-size:1rem}
-    .consulting-point p{margin:0;font-size:.9rem}
-    .consulting-note{padding:18px 20px;border-left:4px solid #1688ff;background:#f1f7fc;border-radius:8px;color:#52677d;margin:24px 0}
-    @media(max-width:800px){.consulting-layout{grid-template-columns:1fr}.consulting-photo{max-width:620px;margin-inline:auto}}
-    @media(max-width:560px){.consulting-hero{padding:42px 0}.consulting-points{grid-template-columns:1fr}.consulting-copy p{font-size:.95rem}}
+    .consulting-point p{margin:0;font-size:.9rem;font-weight:600;color:#40536a;line-height:1.7}
+    .consulting-note{padding:18px 20px;border-left:4px solid #1688ff;background:#f1f7fc;border-radius:8px;color:#40536a;font-weight:600;line-height:1.75;margin:24px 0}
+    .consulting-whatsapp{display:flex;width:100%;max-width:520px;margin:16px auto 0;min-height:50px;align-items:center;justify-content:center;gap:10px;background:#25d366;color:#fff;border:1px solid #20bd5a;border-radius:9px;padding:13px 18px;font-weight:800;text-align:center;box-shadow:0 5px 16px rgba(37,211,102,.24);animation:consultingWhatsappPulse 2.4s ease-in-out infinite}
+    .consulting-whatsapp svg{width:23px;height:23px;flex:0 0 23px}
+    @keyframes consultingWhatsappPulse{0%,100%{box-shadow:0 0 7px rgba(37,211,102,.28),0 0 14px rgba(37,211,102,.16)}50%{box-shadow:0 0 13px rgba(37,211,102,.72),0 0 27px rgba(37,211,102,.42)}}
+    @media(max-width:800px){.consulting-layout{grid-template-columns:1fr}.consulting-photo{max-width:520px;margin-inline:auto}}
+    @media(max-width:560px){.consulting-hero{padding:42px 0}.consulting-points{grid-template-columns:1fr}.consulting-copy p{font-size:.95rem;line-height:1.75}.consulting-photo{width:100%;max-width:100%}.consulting-whatsapp{width:100%;font-size:.92rem;padding:12px 14px}}
   </style>
 </head>
 <body>
@@ -67,6 +70,10 @@
     </article>
     <aside>
       <figure class="consulting-photo"><img src="images/site-guvenligi.webp" alt="Modern bir konut sitesinin girişinde güvenlik görevlisi, güvenlik kulübesi ve araç geçiş bariyeri" loading="lazy"><figcaption>Site girişinde güvenlik, kontrollü geçiş ve ekip koordinasyonu.</figcaption></figure>
+      <a class="consulting-whatsapp" href="https://wa.me/905449538815?text=Merhaba%2C%20site%20g%C3%BCvenli%C4%9Fi%20ve%20haberle%C5%9Fme%20%C3%A7%C3%B6z%C3%BCmleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.02 3.2A12.7 12.7 0 0 0 5.1 22.38L3.3 28.9l6.68-1.75A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-1.98 0-3.92-.53-5.62-1.54l-.4-.24-3.96 1.04 1.06-3.86-.26-.4a10.48 10.48 0 1 1 9.18 5Zm5.76-7.85c-.32-.16-1.9-.94-2.2-1.05-.3-.1-.52-.16-.74.16-.22.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.86-1.61-1.92-1.8-2.24-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.1-.21.05-.4-.03-.56-.08-.16-.74-1.78-1.01-2.44-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.4-.3.32-1.14 1.11-1.14 2.71s1.17 3.14 1.33 3.35c.16.21 2.3 3.51 5.57 4.92.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.9-.78 2.17-1.54.27-.75.27-1.4.19-1.54-.08-.14-.3-.22-.62-.38Z"/></svg>
+        <span>WHATSAPP'TAN BİZE YAZIN</span>
+      </a>
     </aside>
   </div></section>
 </main>

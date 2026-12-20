@@ -168,7 +168,7 @@
 
     /* Markalarımız görseli: oranı korunur, mobilde taşma yapmaz. */
     .brands-poster {
-      max-width: 900px;
+      max-width: 640px;
       margin: 0 auto;
       padding: 0;
       text-align: center;
@@ -184,7 +184,8 @@
     }
     @media (max-width: 640px) {
       .brands-section.section-space { padding: 48px 0; }
-      .brands-poster img { border-radius: 9px; }
+      .brands-poster { max-width: 100%; padding-inline: 8px; }
+      .brands-poster img { width: 100%; max-width: 100%; max-height: none; border-radius: 9px; }
     }
 
   </style>
