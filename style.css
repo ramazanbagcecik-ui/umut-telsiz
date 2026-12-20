@@ -170,3 +170,27 @@ body { min-width: 320px; overflow-x: hidden; }
   .hero-content { padding-block: 48px; }
   .button { letter-spacing: .02em; }
 }
+
+/* Üst menüde WhatsApp iletişim butonu */
+.header-whatsapp{display:inline-flex;align-items:center;justify-content:center;gap:9px;flex:0 0 auto;min-height:44px;padding:10px 16px;border:1px solid #20bd5a;border-radius:8px;background:#25d366;color:#fff;font-size:.76rem;font-weight:800;letter-spacing:.015em;white-space:nowrap;box-shadow:0 4px 12px rgba(37,211,102,.2);transition:background .2s,transform .2s,box-shadow .2s}
+.header-whatsapp:hover{background:#1fbd5a;transform:translateY(-2px);box-shadow:0 7px 17px rgba(37,211,102,.28)}
+.header-whatsapp svg{width:23px;height:23px;flex:0 0 23px}
+@media(max-width:900px){.header-inner{gap:14px}.header-whatsapp{padding:9px 12px;font-size:.7rem}.header-whatsapp svg{width:21px;height:21px;flex-basis:21px}}
+@media(max-width:640px){.header-inner{gap:8px}.header-whatsapp{min-height:38px;padding:7px 9px;gap:6px;font-size:.62rem}.header-whatsapp svg{width:19px;height:19px;flex-basis:19px}.menu-toggle{padding:8px 10px;font-size:.75rem}}
+@media(max-width:380px){.header-whatsapp{padding:7px 7px;font-size:.56rem;gap:4px}.header-whatsapp svg{width:17px;height:17px;flex-basis:17px}.brand img{width:90px;height:64px}}
+
+/* Üst menü WhatsApp butonunda yeşil ışık efekti */
+.header-whatsapp{
+  animation: headerWhatsappPulse 2.4s ease-in-out infinite;
+}
+@keyframes headerWhatsappPulse{
+  0%,100%{
+    box-shadow:0 0 7px rgba(37,211,102,.28),0 0 14px rgba(37,211,102,.16);
+  }
+  50%{
+    box-shadow:0 0 13px rgba(37,211,102,.72),0 0 27px rgba(37,211,102,.42);
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .header-whatsapp{animation:none;}
+}

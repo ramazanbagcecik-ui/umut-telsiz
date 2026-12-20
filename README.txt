@@ -4,11 +4,12 @@ UMUT TELSİZ WEB SİTESİ
 DOSYALAR
 - index.html       Anasayfa
 - hizmetler.html   Hizmetler
+- danismanlik.html Danışmanlık ve Site Güvenliği
 - hakkimizda.html  Hakkımızda
 - iletisim.html    İletişim
 - style.css        Ortak tasarım ve mobil uyum
 - script.js        Mobil menü, yıl ve iletişim formu
-- images/          Kullanıcının sağladığı logo ve fotoğrafların optimize edilmiş halleri
+- images/          Logo ve fotoğraflar (site-guvenligi.webp dahil)
 
 GITHUB'A YÜKLEME
 1. ZIP dosyasını bilgisayarınıza çıkarın.
