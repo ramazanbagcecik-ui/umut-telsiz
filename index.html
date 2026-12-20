@@ -664,7 +664,48 @@
 
     /* Satış ve teknik servis: başlıklar görsellerin dışında, üstte */
     .service-pair-section {
-      background: #071326;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      margin-top: 28px;
+      padding: clamp(38px, 5vw, 62px) 0;
+      background:
+        radial-gradient(ellipse at 8% 8%, rgba(176, 185, 194, .30) 0, rgba(176, 185, 194, 0) 34%),
+        radial-gradient(ellipse at 94% 92%, rgba(190, 198, 207, .34) 0, rgba(190, 198, 207, 0) 38%),
+        linear-gradient(135deg, #ffffff 0%, #f3f5f7 24%, #e4e8ec 50%, #fafbfc 76%, #e9edf1 100%);
+      border-top: 1px solid #d5dbe1;
+      border-bottom: 1px solid #cbd2d9;
+    }
+
+    .service-pair-section::before,
+    .service-pair-section::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      pointer-events: none;
+      border: 2px solid rgba(150, 160, 170, .32);
+      border-radius: 50%;
+      transform: rotate(-12deg);
+    }
+
+    .service-pair-section::before {
+      width: 62%;
+      height: 220px;
+      top: -145px;
+      left: -9%;
+      box-shadow:
+        0 8px 0 rgba(255, 255, 255, .75),
+        0 15px 0 rgba(164, 173, 182, .18);
+    }
+
+    .service-pair-section::after {
+      width: 58%;
+      height: 230px;
+      right: -12%;
+      bottom: -165px;
+      box-shadow:
+        0 -8px 0 rgba(255, 255, 255, .8),
+        0 -15px 0 rgba(164, 173, 182, .18);
     }
 
     .service-pair-grid {
@@ -676,6 +717,11 @@
 
     .service-pair-card {
       min-width: 0;
+      padding: 18px;
+      border: 1px solid #cbd2d9;
+      border-radius: 16px;
+      background: linear-gradient(145deg, rgba(255,255,255,.98), rgba(239,242,245,.96));
+      box-shadow: 0 10px 28px rgba(35, 48, 62, .10), inset 0 1px 0 #ffffff;
     }
 
     .service-pair-heading {
@@ -686,7 +732,7 @@
 
     .service-pair-heading h2 {
       margin: 0 0 12px;
-      color: #ffffff;
+      color: #102b4d;
       font-size: clamp(1.35rem, 2vw, 1.85rem);
       line-height: 1.22;
       font-weight: 800;
@@ -695,7 +741,7 @@
     .service-pair-heading p {
       max-width: 560px;
       margin: 0 auto;
-      color: #ffffff;
+      color: #34465a;
       font-size: 1rem;
       line-height: 1.6;
       font-weight: 700;
