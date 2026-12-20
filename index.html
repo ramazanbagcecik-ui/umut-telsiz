@@ -660,6 +660,63 @@
       }
     }
 
+
+    /* Ana slider altındaki tüm marka telsiz satış tanıtımı */
+    .brands-sales-heading {
+      max-width: 900px;
+      margin: 0 auto 22px;
+      text-align: center;
+    }
+
+    .brands-sales-heading h2 {
+      margin: 0 0 10px;
+      color: #10243b;
+      font-size: clamp(1.45rem, 2.5vw, 2.1rem);
+      line-height: 1.2;
+    }
+
+    .brands-sales-heading p {
+      max-width: 760px;
+      margin: 0 auto;
+      color: #465365;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .brands-sales-banner {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .brands-sales-banner img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2.4 / 1;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+
+    @media (max-width: 640px) {
+      .brands-sales-heading {
+        margin-bottom: 16px;
+        padding: 0 4px;
+      }
+
+      .brands-sales-heading h2 {
+        font-size: 1.35rem;
+      }
+
+      .brands-sales-heading p {
+        font-size: .92rem;
+      }
+
+      .brands-sales-banner img {
+        border-radius: 8px;
+      }
+    }
+
   </style>
 </head>
 
@@ -756,25 +813,17 @@
       </div>
     </section>
 
-    <section class="brands-section section-space" aria-label="Satış ve teknik servis hizmetlerimiz">
+    <section class="brands-section section-space" aria-labelledby="brands-sales-title">
       <div class="container">
-        <div class="brands-layout">
-          <article class="service-feature">
-            <h2>Tüm Marka Telsizlerde Satış Hizmetlerimiz</h2>
-            <p>Farklı marka telsizlerde satış ve haberleşme ekipmanları için ürün seçenekleri sunuyoruz.</p>
-            <img src="images/markalarimiz.webp"
-                 alt="UMUT TELSİZ'in hizmet verdiği telsiz markaları"
-                 loading="lazy" width="1254" height="1254">
-          </article>
-
-          <article class="service-feature service-feature-repair">
-            <h2>Tamir Bakım Onarım Hizmetlerimiz</h2>
-            <p>Telsiz cihazlarınız için teknik servis, bakım ve onarım hizmetleri sunuyoruz.</p>
-            <img src="images/tamir-bakim.webp"
-                 alt="Elektronik devre üzerinde tamir ve bakım işlemi yapan teknisyen"
-                 loading="lazy" width="400" height="433">
-          </article>
+        <div class="brands-sales-heading">
+          <h2 id="brands-sales-title">Tüm Marka Telsizlerde Satış Hizmetlerimiz</h2>
+          <p>Farklı marka telsiz modellerini ve haberleşme ekipmanlarını ihtiyaçlarınıza uygun seçeneklerle sunuyoruz.</p>
         </div>
+        <figure class="brands-sales-banner">
+          <img src="images/tum-markalar-satis-noktasi.webp"
+               alt="Telsiz modelleri ve farklı telsiz markalarının logoları; tüm markaların satış noktası"
+               loading="lazy" width="1400" height="700">
+        </figure>
       </div>
     </section>
 
