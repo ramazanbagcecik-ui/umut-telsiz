@@ -875,6 +875,29 @@
       }
     }
 
+
+    /* Üst menü yazıları: masaüstünde 18px */
+    .site-header .main-nav a {
+      font-size: 18px !important;
+      line-height: 1.25;
+      font-weight: 600;
+    }
+
+    /* Logo: işaretlenen sol üst konuma taşı */
+    .site-header .header-inner > .brand {
+      transform: translate(-330px, -18px) !important;
+    }
+
+    @media (max-width: 640px) {
+      .site-header .main-nav a {
+        font-size: 16px !important;
+      }
+
+      .site-header .header-inner > .brand {
+        transform: translate(-12px, -5px) !important;
+      }
+    }
+
   </style>
 </head>
 
