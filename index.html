@@ -166,26 +166,76 @@
     }
 
 
-    /* Markalarımız görseli: oranı korunur, mobilde taşma yapmaz. */
-    .brands-poster {
-      max-width: 640px;
+    /* Markalarımız ve tamir-bakım görselleri: metin solda, görseller sağda. */
+    .brands-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, 390px);
+      align-items: center;
+      gap: clamp(24px, 4vw, 52px);
+    }
+    .brands-layout .section-heading {
+      min-width: 0;
+      margin: 0;
+      text-align: left;
+    }
+    .brands-layout .section-heading h2 {
+      max-width: 720px;
+      margin-left: 0;
+      margin-right: 0;
+    }
+    .brands-layout .section-heading p:last-child {
+      max-width: 620px;
+      margin-left: 0;
+      margin-right: 0;
+    }
+    .brands-visuals {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      max-width: 390px;
       margin: 0 auto;
+    }
+    .brands-poster {
+      min-width: 0;
+      width: 100%;
+      margin: 0;
       padding: 0;
-      text-align: center;
     }
     .brands-poster img {
       display: block;
       width: 100%;
-      height: auto;
-      max-height: 900px;
+      height: 170px;
       object-fit: contain;
-      border-radius: 14px;
+      border-radius: 12px;
       box-shadow: 0 12px 32px rgba(16, 36, 59, .10);
+      background: #fff;
+    }
+    .brands-poster.repair-poster img {
+      object-fit: cover;
     }
     @media (max-width: 640px) {
       .brands-section.section-space { padding: 48px 0; }
-      .brands-poster { max-width: 100%; padding-inline: 8px; }
-      .brands-poster img { width: 100%; max-width: 100%; max-height: none; border-radius: 9px; }
+      .brands-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+      }
+      .brands-layout .section-heading { text-align: center; }
+      .brands-layout .section-heading h2,
+      .brands-layout .section-heading p:last-child {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .brands-visuals {
+        width: 100%;
+        max-width: 390px;
+        gap: 10px;
+      }
+      .brands-poster img {
+        height: clamp(125px, 38vw, 180px);
+        border-radius: 9px;
+      }
     }
 
   </style>
@@ -228,14 +278,21 @@
 
   <section class="brands-section section-space" aria-labelledby="brands-title">
     <div class="container">
-      <div class="section-heading">
-        <p class="eyebrow blue-text">UMUT TELSİZ</p>
-        <h2 id="brands-title">Tüm Marka Telsizlerde Satış, Teknik Servis ve Tamir Hizmetleri</h2>
-        <p>Farklı ihtiyaçlara yönelik telsiz ve haberleşme ekipmanlarında birçok markanın ürün seçeneklerini sunuyoruz.</p>
+      <div class="brands-layout">
+        <div class="section-heading">
+          <p class="eyebrow blue-text">UMUT TELSİZ</p>
+          <h2 id="brands-title">Tüm Marka Telsizlerde Satış, Teknik Servis ve Tamir Hizmetleri</h2>
+          <p>Farklı ihtiyaçlara yönelik telsiz ve haberleşme ekipmanlarında birçok markanın ürün seçeneklerini sunuyoruz.</p>
+        </div>
+        <div class="brands-visuals" aria-label="Telsiz markaları ve tamir bakım hizmetleri">
+          <figure class="brands-poster">
+            <img src="images/markalarimiz.webp" alt="Umut Telsiz'in hizmet verdiği telsiz markaları" loading="lazy" width="1254" height="1254">
+          </figure>
+          <figure class="brands-poster repair-poster">
+            <img src="images/tamir-bakim.webp" alt="Telsiz cihazı teknik tamir ve bakım işlemi" loading="lazy" width="1672" height="941">
+          </figure>
+        </div>
       </div>
-      <figure class="brands-poster">
-        <img src="images/markalarimiz.webp" alt="Umut Telsiz satış, bakım ve yedek parça hizmetleri ile telsiz markaları" loading="lazy" width="1254" height="1254">
-      </figure>
     </div>
   </section>
 
