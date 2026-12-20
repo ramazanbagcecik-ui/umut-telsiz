@@ -11,7 +11,7 @@ img{display:block;max-width:100%}
 .site-header{position:relative;z-index:10;background:#fff;color:#14263b;border-bottom:1px solid #e6eaf0;box-shadow:0 3px 14px rgba(18,38,61,.06)}
 .header-inner{min-height:138px;display:flex;align-items:center;justify-content:space-between;gap:28px}
 .brand{display:flex;align-items:center;gap:0;flex:0 0 auto}
-.brand img{width:190px;height:132px;object-fit:contain;filter:drop-shadow(0 0 7px rgba(20,120,237,.38)) drop-shadow(0 0 15px rgba(20,120,237,.22))}
+.brand img{width:190px;height:132px;object-fit:contain;filter:none}
 .main-nav{display:flex;align-items:center;gap:clamp(18px,2.7vw,34px)}
 .main-nav a{position:relative;font-size:.9rem;font-weight:800;letter-spacing:.025em;color:#20364e;padding:12px 0;transition:color .2s}
 .main-nav a::after{content:"";position:absolute;left:0;right:100%;bottom:3px;height:3px;border-radius:4px;background:linear-gradient(90deg,#086bd2,#62b4ff);transition:right .22s}
@@ -67,7 +67,7 @@ img{display:block;max-width:100%}
 .page-hero h1::after{content:"";display:block;width:64px;height:4px;border-radius:3px;margin-top:16px;background:linear-gradient(90deg,#086bd2,#70baff)}
 .page-hero p:last-child{margin:0;color:#5c6d80;font-size:1.02rem}
 .about-copy{text-align:center}
-.about-logo{width:min(100%,500px);height:auto;max-height:390px;object-fit:contain;margin:0 auto 22px;filter:drop-shadow(0 0 9px rgba(27,119,255,.24))}
+.about-logo{width:min(100%,500px);height:auto;max-height:390px;object-fit:contain;margin:0 auto 22px;filter:none}
 .about-copy p{color:#5d6d82;font-size:1.03rem}
 .about-copy .button{margin-top:18px}
 .contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}
@@ -193,4 +193,21 @@ body { min-width: 320px; overflow-x: hidden; }
 }
 @media(prefers-reduced-motion:reduce){
   .header-whatsapp{animation:none;}
+}
+
+
+/* Tum sayfalarda ana sayfadaki header logo konumu; logo golgesi kapali */
+.site-header .header-inner > .brand {
+  transform: translate(-205px, -8px) !important;
+}
+.site-header .header-inner > .brand img,
+.about-logo,
+.about-copy .about-small-logo {
+  filter: none !important;
+}
+
+@media (max-width: 640px) {
+  .site-header .header-inner > .brand {
+    transform: translate(-12px, -5px) !important;
+  }
 }
