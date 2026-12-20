@@ -610,6 +610,56 @@
       .hero-slide { transition: none; }
     }
 
+
+    /* Header logosu: hafif yukarı ve sola hizalama */
+    .site-header .header-inner > .brand {
+      position: relative;
+      left: -10px;
+      top: -6px;
+      align-self: center;
+      display: flex;
+      align-items: center;
+      flex: 0 0 auto;
+    }
+
+    .site-header .header-inner > .brand img {
+      display: block;
+      max-width: min(100%, 245px);
+      height: auto;
+      object-fit: contain;
+    }
+
+    /* Satış ve teknik servis görselleri: her ekranda eşit ölçü */
+    .brands-layout .service-feature img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      height: auto;
+      object-fit: contain;
+      object-position: center;
+      border-radius: 12px;
+      background: #f4f6f8;
+    }
+
+    .brands-layout .service-feature-repair img {
+      object-fit: cover;
+      object-position: center;
+    }
+
+    @media (max-width: 640px) {
+      .site-header .header-inner > .brand {
+        left: -5px;
+        top: -3px;
+        max-width: min(58vw, 220px);
+      }
+
+      .brands-layout .service-feature img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        height: auto;
+      }
+    }
+
   </style>
 </head>
 
