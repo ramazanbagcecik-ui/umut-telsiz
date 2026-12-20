@@ -6,7 +6,7 @@
   <meta name="description" content="UMUT TELSİZ; İstanbul'da telsiz, Hollyland interkom, metal dedektör ve bariyer kiralama hizmetleri sunar.">
   <meta name="theme-color" content="#071326">
   <title>UMUT TELSİZ | Telsiz ve Güvenlik Ekipmanları Kiralama</title>
-  <link rel="preload" as="image" href="images/anasayfa-guvenlik.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="images/slider-telsiz-satis.webp" fetchpriority="high">
   <link rel="stylesheet" href="style.css">
 
   <style>
@@ -483,113 +483,131 @@
     }
 
 
-    /* 2. ve 3. slayt: açıklama solda, kullanıcının ürün görselleri sağda */
-    .hero-slide-split {
-      background: linear-gradient(115deg, #061a3a 0%, #07366c 54%, #087ac4 100%);
+    /* Üç hizmet slaytı: tam genişlik arka plan fotoğrafı ve solda okunaklı metin */
+    .hero-slider {
+      min-height: clamp(420px, 31vw, 585px);
+      height: clamp(420px, 31vw, 585px);
     }
 
-    .hero-slide-split .hero-shade {
-      background:
-        radial-gradient(circle at 78% 48%, rgba(20, 156, 255, .22), transparent 42%),
-        linear-gradient(90deg, rgba(3, 17, 39, .20), rgba(3, 17, 39, 0));
-    }
-
-    .hero-split-inner {
-      position: relative;
-      z-index: 2;
-      display: grid;
-      grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
-      align-items: center;
-      gap: clamp(12px, 2vw, 28px);
-      width: 100%;
-      padding-top: 44px;
-      padding-bottom: 62px;
-    }
-
-    .hero-slide-split .hero-content {
-      width: auto;
-      min-width: 0;
-      padding: 0;
-    }
-
-    .hero-slide-split .home-hero-title {
-      max-width: 600px;
-      font-size: clamp(1.8rem, 3.2vw, 2.8rem);
-      line-height: 1.12;
-    }
-
-    .hero-slide-split .home-hero-copy {
-      max-width: 560px;
-      font-size: clamp(.98rem, 1.35vw, 1.15rem);
-    }
-
-    .hero-products {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-width: 0;
-      width: 100%;
-    }
-
-    .hero-products img {
+    .hero-slide .hero-image {
+      position: absolute;
+      inset: 0;
       display: block;
       width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .hero-slide .hero-shade {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(90deg,
+        rgba(3, 15, 32, .88) 0%,
+        rgba(3, 15, 32, .72) 34%,
+        rgba(3, 15, 32, .28) 66%,
+        rgba(3, 15, 32, .08) 100%);
+    }
+
+    .hero-slide .hero-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 760px;
+      margin-left: max(calc((100% - 1200px) / 2), 5.5%);
+      margin-right: auto;
+      padding: 64px 20px 76px 0;
+      box-sizing: border-box;
+    }
+
+    .hero-slide .home-hero-title {
+      max-width: 720px;
+      font-size: clamp(2rem, 3.2vw, 3.25rem);
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+
+    .hero-slide .home-hero-copy {
       max-width: 650px;
-      height: auto;
-      max-height: 440px;
-      object-fit: contain;
-      filter: drop-shadow(0 14px 24px rgba(0, 0, 0, .16));
+      font-size: clamp(1rem, 1.35vw, 1.2rem);
+      line-height: 1.6;
+      margin-bottom: 24px;
     }
 
     @media (max-width: 760px) {
-      .hero-slide-split {
-        align-items: flex-start;
+      .hero-slider {
+        height: 540px;
+        min-height: 540px;
       }
 
-      .hero-split-inner {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 8px;
-        padding: 42px 22px 78px;
-        align-content: start;
+      .hero-slide .hero-image {
+        object-position: center center;
       }
 
-      .hero-slide-split .hero-content {
-        padding: 0;
+      .hero-slide .hero-shade {
+        background: linear-gradient(90deg,
+          rgba(3, 15, 32, .82) 0%,
+          rgba(3, 15, 32, .62) 62%,
+          rgba(3, 15, 32, .35) 100%),
+          linear-gradient(0deg, rgba(3, 15, 32, .25), transparent 65%);
       }
 
-      .hero-slide-split .home-hero-title {
-        max-width: 100%;
-        font-size: clamp(1.65rem, 7vw, 2.15rem);
-      }
-
-      .hero-slide-split .home-hero-copy {
-        max-width: 100%;
-        font-size: .94rem;
-        line-height: 1.5;
-        margin-bottom: 16px;
-      }
-
-      .hero-products img {
+      .hero-slide .hero-content {
         width: 100%;
-        max-width: 520px;
-        max-height: 260px;
+        max-width: 100%;
+        margin: 0;
+        padding: 64px 24px 88px;
       }
+
+      .hero-slide .home-hero-title {
+        max-width: 100%;
+        font-size: clamp(1.75rem, 7vw, 2.35rem);
+        line-height: 1.13;
+      }
+
+      .hero-slide .home-hero-copy {
+        max-width: 100%;
+        font-size: .98rem;
+        line-height: 1.55;
+      }
+
+      .hero-slider-arrow {
+        top: auto;
+        bottom: 15px;
+        width: 38px;
+        height: 38px;
+      }
+
+      .hero-slider-prev { left: 14px; }
+      .hero-slider-next { right: 14px; }
+      .hero-slider-dots { bottom: 28px; }
     }
 
     @media (max-width: 420px) {
-      .hero-split-inner {
-        padding-left: 18px;
-        padding-right: 18px;
+      .hero-slider {
+        height: 560px;
+        min-height: 560px;
       }
 
-      .hero-products img {
-        max-height: 220px;
+      .hero-slide .hero-content {
+        padding: 52px 19px 88px;
       }
 
-      .hero-slide-split .hero-actions {
-        gap: 8px;
+      .hero-slide .hero-actions {
+        gap: 9px;
         flex-wrap: wrap;
       }
+
+      .hero-slide .hero-actions .button {
+        font-size: .78rem;
+        padding-left: 13px;
+        padding-right: 13px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-slide { transition: none; }
     }
 
   </style>
@@ -629,9 +647,9 @@
       <div class="hero-slides">
         <article class="hero-slide is-active" aria-hidden="false">
           <img class="hero-image"
-               src="images/anasayfa-guvenlik.webp"
-               alt="Etkinlik alanında telsiz kullanan güvenlik görevlisi"
-               fetchpriority="high">
+               src="images/slider-telsiz-satis.webp"
+               alt="Organizasyon alanında elinde telsiz tutan güvenlik görevlisi ve sağ tarafta farklı telsiz modelleri"
+               fetchpriority="high" width="2172" height="724">
           <div class="hero-shade"></div>
           <div class="container hero-content">
             <p class="hero-kicker">UMUT TELSİZ</p>
@@ -644,40 +662,36 @@
           </div>
         </article>
 
-        <article class="hero-slide hero-slide-split" aria-hidden="true">
-          <div class="container hero-split-inner">
-            <div class="hero-content">
-              <p class="hero-kicker">UMUT TELSİZ</p>
-              <h2 class="home-hero-title">Güvenlik Hizmetlerimiz</h2>
-              <p class="hero-copy home-hero-copy">X-Ray bagaj tarama cihazı, kapı tipi metal dedektör ve el tipi metal dedektör çözümleriyle etkinlik, fuar ve organizasyonlarda güvenli giriş kontrolü sağlıyoruz.</p>
-              <div class="hero-actions">
-                <a class="button button-call glow-blue" href="tel:+905449538815">HEMEN ARA</a>
-                <a class="button button-outline" href="hizmetler.html">HİZMETLERİMİZİ İNCELE</a>
-              </div>
-            </div>
-            <div class="hero-products">
-              <img src="images/guvenlik-urunleri-grup.webp"
-                   alt="X-Ray bagaj tarayıcı, kapı tipi metal dedektör ve el tipi metal dedektör"
-                   loading="lazy" width="1200" height="760">
+        <article class="hero-slide" aria-hidden="true">
+          <img class="hero-image"
+               src="images/slider-guvenlik-hizmetleri.webp"
+               alt="Güvenlik görevlileri, el tipi Super Scanner dedektör, kapı tipi metal dedektör ve X-Ray cihazı bulunan kontrol noktası"
+               loading="lazy" width="2172" height="724">
+          <div class="hero-shade"></div>
+          <div class="container hero-content">
+            <p class="hero-kicker">UMUT TELSİZ</p>
+            <h2 class="home-hero-title">Güvenlik Hizmetlerimiz</h2>
+            <p class="hero-copy home-hero-copy">X-Ray bagaj tarama cihazı, kapı tipi metal dedektör ve el tipi metal dedektör çözümleriyle etkinlik, fuar ve organizasyonlarda güvenli giriş kontrolü sağlıyoruz.</p>
+            <div class="hero-actions">
+              <a class="button button-call glow-blue" href="tel:+905449538815">HEMEN ARA</a>
+              <a class="button button-outline" href="hizmetler.html">HİZMETLERİMİZİ İNCELE</a>
             </div>
           </div>
         </article>
 
-        <article class="hero-slide hero-slide-split" aria-hidden="true">
-          <div class="container hero-split-inner">
-            <div class="hero-content">
-              <p class="hero-kicker">UMUT TELSİZ</p>
-              <h2 class="home-hero-title">Bariyer Hizmetlerimiz</h2>
-              <p class="hero-copy home-hero-copy">Etkinlik, organizasyon ve alan güvenliği için akordiyon bariyer, pirinç şerit bariyer ve mojo bariyer kiralama çözümleri sunuyoruz.</p>
-              <div class="hero-actions">
-                <a class="button button-call glow-blue" href="tel:+905449538815">HEMEN ARA</a>
-                <a class="button button-outline" href="hizmetler.html">HİZMETLERİMİZİ İNCELE</a>
-              </div>
-            </div>
-            <div class="hero-products">
-              <img src="images/bariyer-urunleri-grup.webp"
-                   alt="Akordiyon bariyer, pirinç şerit bariyer ve siyah mojo bariyer"
-                   loading="lazy" width="1200" height="760">
+        <article class="hero-slide" aria-hidden="true">
+          <img class="hero-image"
+               src="images/slider-bariyer-hizmetleri.webp"
+               alt="Konser alanında polis bariyerleri, siyah mojo bariyer, protokol pirinç bariyerleri ve şerit bariyerler"
+               loading="lazy" width="2172" height="724">
+          <div class="hero-shade"></div>
+          <div class="container hero-content">
+            <p class="hero-kicker">UMUT TELSİZ</p>
+            <h2 class="home-hero-title">Bariyer Hizmetlerimiz</h2>
+            <p class="hero-copy home-hero-copy">Konser, etkinlik ve organizasyonlar için polis bariyeri, mojo bariyer, protokol pirinç bariyeri ve şerit bariyer çözümleri.</p>
+            <div class="hero-actions">
+              <a class="button button-call glow-blue" href="tel:+905449538815">HEMEN ARA</a>
+              <a class="button button-outline" href="hizmetler.html">HİZMETLERİMİZİ İNCELE</a>
             </div>
           </div>
         </article>
