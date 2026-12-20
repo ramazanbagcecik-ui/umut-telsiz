@@ -661,59 +661,84 @@
     }
 
 
-    /* Ana slider altındaki tüm marka telsiz satış tanıtımı */
-    .brands-sales-heading {
-      max-width: 900px;
-      margin: 0 auto 22px;
+
+    /* Satış ve teknik servis: başlıklar görsellerin dışında, üstte */
+    .service-pair-section {
+      background: #071326;
+    }
+
+    .service-pair-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(20px, 3vw, 38px);
+      align-items: start;
+    }
+
+    .service-pair-card {
+      min-width: 0;
+    }
+
+    .service-pair-heading {
+      min-height: 132px;
+      margin: 0 0 18px;
       text-align: center;
     }
 
-    .brands-sales-heading h2 {
-      margin: 0 0 10px;
-      color: #10243b;
-      font-size: clamp(1.45rem, 2.5vw, 2.1rem);
-      line-height: 1.2;
+    .service-pair-heading h2 {
+      margin: 0 0 12px;
+      color: #ffffff;
+      font-size: clamp(1.35rem, 2vw, 1.85rem);
+      line-height: 1.22;
+      font-weight: 800;
     }
 
-    .brands-sales-heading p {
-      max-width: 760px;
+    .service-pair-heading p {
+      max-width: 560px;
       margin: 0 auto;
-      color: #465365;
+      color: #ffffff;
       font-size: 1rem;
       line-height: 1.6;
+      font-weight: 700;
     }
 
-    .brands-sales-banner {
+    .service-pair-image {
       width: 100%;
-      max-width: 1080px;
-      margin: 0 auto;
+      margin: 0;
+      overflow: hidden;
+      border-radius: 12px;
+      background: #ffffff;
     }
 
-    .brands-sales-banner img {
+    .service-pair-image img {
       display: block;
       width: 100%;
+      aspect-ratio: 2 / 1;
       height: auto;
-      aspect-ratio: 2.4 / 1;
-      object-fit: contain;
-      border-radius: 12px;
+      object-fit: cover;
+      object-position: center;
     }
 
-    @media (max-width: 640px) {
-      .brands-sales-heading {
-        margin-bottom: 16px;
-        padding: 0 4px;
+    @media (max-width: 760px) {
+      .service-pair-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
       }
 
-      .brands-sales-heading h2 {
-        font-size: 1.35rem;
+      .service-pair-heading {
+        min-height: 0;
+        margin-bottom: 14px;
       }
 
-      .brands-sales-heading p {
-        font-size: .92rem;
+      .service-pair-heading h2 {
+        font-size: 1.4rem;
       }
 
-      .brands-sales-banner img {
-        border-radius: 8px;
+      .service-pair-heading p {
+        font-size: .94rem;
+      }
+
+      .service-pair-image img {
+        aspect-ratio: 2 / 1;
       }
     }
 
@@ -813,17 +838,33 @@
       </div>
     </section>
 
-    <section class="brands-section section-space" aria-labelledby="brands-sales-title">
+    <section class="brands-section section-space service-pair-section" aria-label="Telsiz satış ve teknik servis hizmetleri">
       <div class="container">
-        <div class="brands-sales-heading">
-          <h2 id="brands-sales-title">Tüm Marka Telsizlerde Satış Hizmetlerimiz</h2>
-          <p>Farklı marka telsiz modellerini ve haberleşme ekipmanlarını ihtiyaçlarınıza uygun seçeneklerle sunuyoruz.</p>
+        <div class="service-pair-grid">
+          <article class="service-pair-card">
+            <div class="service-pair-heading">
+              <h2>Tüm Marka Telsizlerde Satış Hizmetlerimiz</h2>
+              <p>Farklı marka telsiz modellerini ve haberleşme ekipmanlarını ihtiyaçlarınıza uygun seçeneklerle sunuyoruz.</p>
+            </div>
+            <figure class="service-pair-image">
+              <img src="images/telsiz-satis-gorseli.webp"
+                   alt="Farklı marka el telsizleri ve üretici marka logoları"
+                   loading="lazy" width="1400" height="644">
+            </figure>
+          </article>
+
+          <article class="service-pair-card">
+            <div class="service-pair-heading">
+              <h2>Telsiz Tamir Bakım Onarım Hizmetlerimiz</h2>
+              <p>Telsiz cihazlarınız için arıza tespiti, teknik servis, bakım ve onarım hizmetleri sunuyoruz.</p>
+            </div>
+            <figure class="service-pair-image">
+              <img src="images/telsiz-tamir-atolyesi.webp"
+                   alt="Telsiz cihazlarının test ve onarım işlemleri için hazırlanmış teknik servis atölyesi"
+                   loading="lazy" width="1680" height="840">
+            </figure>
+          </article>
         </div>
-        <figure class="brands-sales-banner">
-          <img src="images/tum-markalar-satis-noktasi.webp"
-               alt="Telsiz modelleri ve farklı telsiz markalarının logoları; tüm markaların satış noktası"
-               loading="lazy" width="1400" height="700">
-        </figure>
       </div>
     </section>
 
