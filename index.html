@@ -815,6 +815,66 @@
       }
     }
 
+
+    /* Neden bizi tercih etmelisiniz? kutusu: metalik mavi, belirgin yazı */
+    .why-us .section-heading p.why-us-intro {
+      background:
+        linear-gradient(145deg, #0b4f86 0%, #167fbd 24%, #3b9bd0 48%, #126ca8 72%, #073d70 100%);
+      border: 1px solid #8cc8e8;
+      outline: 1px solid rgba(7, 54, 91, .35);
+      outline-offset: -5px;
+      color: #ffffff !important;
+      font-weight: 800;
+      letter-spacing: .01em;
+      text-shadow: 0 1px 2px rgba(0, 24, 48, .55);
+      box-shadow:
+        0 8px 20px rgba(7, 56, 94, .22),
+        inset 0 1px 0 rgba(255,255,255,.42),
+        inset 0 -2px 5px rgba(0,25,50,.18);
+    }
+
+    /* Logo: üst kenara ve sol tarafa daha yakın */
+    .site-header .header-inner > .brand {
+      left: -30px;
+      top: -16px;
+    }
+
+    @media (max-width: 640px) {
+      .site-header .header-inner > .brand {
+        left: -14px;
+        top: -8px;
+      }
+    }
+
+
+    /* Metalik mavi kutu: belirgin beyaz yazı ve ince kontur */
+    .why-us .section-heading p.why-us-intro {
+      background:
+        linear-gradient(135deg, #073b68 0%, #126da8 28%, #3197c9 50%, #176fa9 72%, #073b68 100%);
+      border: 1px solid #a8d8f1;
+      outline: 2px solid rgba(8, 65, 105, .32);
+      outline-offset: -5px;
+      color: #ffffff !important;
+      font-weight: 800;
+      -webkit-text-stroke: .25px rgba(255,255,255,.5);
+      text-shadow: 0 1px 2px rgba(0, 24, 48, .7);
+      box-shadow:
+        0 9px 22px rgba(7, 56, 94, .24),
+        inset 0 1px 0 rgba(255,255,255,.48),
+        inset 0 -3px 7px rgba(0,25,50,.2);
+    }
+
+    /* Logo: sol üst köşeye daha fazla yaklaştır ve yukarı taşı */
+    .site-header .header-inner > .brand {
+      transform: translate(-42px, -24px);
+    }
+
+    @media (max-width: 640px) {
+      .site-header .header-inner > .brand {
+        transform: translate(-17px, -10px);
+      }
+    }
+
   </style>
 </head>
 
