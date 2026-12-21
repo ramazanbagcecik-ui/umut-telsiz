@@ -866,6 +866,23 @@
   }
 }
 </style>
+
+<style>
+/* Mobilde 4. slaytın yeni görselini önbelleğe takılmadan ve doğru kadrajla göster. */
+@media (max-width: 760px) {
+  .hero-slider .hero-slide .hero-image-site-security {
+    object-fit: cover !important;
+    object-position: 52% center !important;
+  }
+}
+@media (max-width: 640px) {
+  .hero.hero-slider { height: 390px !important; min-height: 390px !important; }
+}
+@media (max-width: 420px) {
+  .hero.hero-slider { height: 360px !important; min-height: 360px !important; }
+}
+</style>
+
 </head>
 
 <body class="home-page">
@@ -950,7 +967,7 @@
 
         <article class="hero-slide" aria-hidden="true">
           <img class="hero-image hero-image-site-security"
-               src="images/slider-site-guvenligi.webp"
+               src="images/slider-site-guvenligi-v2.webp"
                alt="Site girişinde görev yapan, telsiz kullanan ve araç altı kontrol aynasıyla devriye yapan yüzleri görünmeyen güvenlik görevlileri"
                loading="lazy" width="2170" height="725" decoding="async">
           <div class="hero-shade"></div>
