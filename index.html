@@ -236,7 +236,7 @@
       }
     }
 
-    /* Üç hizmetli, mobil uyumlu ana sayfa görsel alanı */
+    /* Dört hizmetli, mobil uyumlu ana sayfa görsel alanı */
     .hero-slider {
       position: relative;
       min-height: clamp(390px, 43vw, 590px);
@@ -497,6 +497,16 @@
       height: 100%;
       object-fit: cover;
       object-position: center;
+    }
+
+    .hero-slide .hero-image-site-security {
+      object-position: center 38%;
+    }
+
+    @media (max-width: 760px) {
+      .hero-slide .hero-image-site-security {
+        object-position: 38% center;
+      }
     }
 
     .hero-slide .hero-shade {
@@ -888,6 +898,22 @@
             </div>
           </div>
         </article>
+
+        <article class="hero-slide" aria-hidden="true">
+          <img class="hero-image hero-image-site-security"
+               src="images/slider-site-guvenligi.webp"
+               alt="Site çevresinde devriye gezen güvenlik görevlisi"
+               loading="lazy" width="576" height="384" decoding="async">
+          <div class="hero-shade"></div>
+          <div class="container hero-content">
+            <h2 class="home-hero-title">Site Güvenliği Hizmetleri</h2>
+            <p class="hero-copy home-hero-copy">Yaşam alanları ve siteler için güvenlik ihtiyaçlarına yönelik profesyonel çözümler ve danışmanlık desteği.</p>
+            <div class="hero-actions">
+              <a class="button button-call glow-blue" href="tel:+905449538815">HEMEN ARA</a>
+              <a class="button button-outline" href="danismanlik.html">DETAYLI BİLGİ</a>
+            </div>
+          </div>
+        </article>
       </div>
 
       <button class="hero-slider-arrow hero-slider-prev" type="button" aria-label="Önceki hizmet">‹</button>
@@ -896,6 +922,7 @@
         <button class="is-active" type="button" aria-label="1. slayt" aria-current="true"></button>
         <button type="button" aria-label="2. slayt" aria-current="false"></button>
         <button type="button" aria-label="3. slayt" aria-current="false"></button>
+        <button type="button" aria-label="4. slayt" aria-current="false"></button>
       </div>
     </section>
 
