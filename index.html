@@ -944,6 +944,137 @@
 }
 </style>
 
+
+  <style>
+    /* Mobil görsel düzeni: fotoğrafları kırpmadan gösterir.
+       Masaüstü görünümüne müdahale etmez. */
+    @media (max-width: 760px) {
+      /* Ana sayfa slider fotoğrafları: tam genişlik, doğal 3:1 oran */
+      .hero.hero-slider {
+        height: 470px !important;
+        min-height: 470px !important;
+        background: #071326;
+      }
+
+      .hero-slider .hero-slide {
+        display: block;
+      }
+
+      .hero-slider .hero-slide .hero-image {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 3 / 1;
+        object-fit: contain !important;
+        object-position: center top !important;
+        background: #071326;
+      }
+
+      .hero-slider .hero-slide .hero-shade {
+        top: 0;
+        height: calc(100vw / 3 + 10px);
+        background: linear-gradient(to bottom, rgba(7,19,38,0) 65%, #071326 100%);
+      }
+
+      .hero-slider .hero-slide .hero-content {
+        position: relative;
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: calc(100vw / 3 + 18px) 18px 58px !important;
+        box-sizing: border-box;
+        text-align: left;
+      }
+
+      .hero-slider .hero-slide .home-hero-title {
+        max-width: 100%;
+        font-size: clamp(1.35rem, 5.8vw, 1.8rem) !important;
+        line-height: 1.15;
+        margin-bottom: 10px;
+      }
+
+      .hero-slider .hero-slide .home-hero-copy {
+        max-width: 100%;
+        font-size: .86rem !important;
+        line-height: 1.45;
+        margin-bottom: 13px;
+      }
+
+      .hero-slider .hero-slide .hero-actions {
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+
+      .hero-slider .hero-slide .hero-actions .button {
+        min-height: 38px;
+        padding: 9px 12px;
+        font-size: .68rem;
+      }
+
+      .hero-slider .hero-slider-arrow {
+        top: auto;
+        bottom: 10px;
+      }
+
+      .hero-slider .hero-slider-dots {
+        bottom: 20px;
+      }
+
+      /* Satış ve tamir fotoğrafları: en-boy oranını koru, kırpma yapma */
+      .service-pair-image img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: auto;
+        max-height: 360px;
+        object-fit: contain !important;
+        object-position: center;
+        background: #fff;
+      }
+
+      /* Neden bizi tercih etmelisiniz kartlarındaki fotoğraflar */
+      .why-us-card > img,
+      .why-us-card-reverse > img {
+        display: block;
+        width: 100%;
+        height: auto !important;
+        max-height: 360px;
+        aspect-ratio: auto;
+        object-fit: contain !important;
+        object-position: center;
+        background: #f4f6f8;
+      }
+
+      /* Bu sayfadaki diğer içerik görselleri de ekrana taşmasın */
+      .home-page main img {
+        max-width: 100%;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .hero.hero-slider {
+        height: 445px !important;
+        min-height: 445px !important;
+      }
+
+      .hero-slider .hero-slide .hero-content {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+      }
+
+      .hero-slider .hero-slide .home-hero-title {
+        font-size: 1.34rem !important;
+      }
+
+      .hero-slider .hero-slide .home-hero-copy {
+        font-size: .82rem !important;
+      }
+    }
+  </style>
+
 </head>
 
 <body class="home-page">
