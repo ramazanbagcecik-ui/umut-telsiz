@@ -1022,6 +1022,139 @@
 }
 
 </style>
+
+<style>
+/* Mobil ana sayfa slider: görsel tam genişlikte, kırpılmadan ve lacivert alana yumuşak geçişle görünür. */
+@media (max-width: 640px) {
+  .hero.hero-slider {
+    position: relative !important;
+    display: block !important;
+    height: 470px !important;
+    min-height: 470px !important;
+    overflow: hidden !important;
+    background: #061326 !important;
+  }
+
+  .hero-slider .hero-slides {
+    position: absolute !important;
+    inset: 0 !important;
+  }
+
+  .hero-slider .hero-slide {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    opacity: 0;
+    visibility: hidden;
+    overflow: hidden;
+    background: #061326;
+  }
+
+  .hero-slider .hero-slide.is-active {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .hero-slider .hero-slide .hero-image {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: auto !important;
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 3 / 1 !important;
+    object-fit: contain !important;
+    object-position: center top !important;
+    background: #061326 !important;
+  }
+
+  /* Fotoğrafın alt kenarı düz bitmesin; lacivert zemine doğru yumuşakça kaybolsun. */
+  .hero-slider .hero-slide .hero-shade {
+    position: absolute !important;
+    z-index: 1 !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: auto !important;
+    height: calc(100vw / 3 + 76px) !important;
+    background: linear-gradient(
+      to bottom,
+      rgba(6, 19, 38, 0) 0%,
+      rgba(6, 19, 38, 0) 48%,
+      rgba(6, 19, 38, .28) 66%,
+      rgba(6, 19, 38, .78) 84%,
+      #061326 100%
+    ) !important;
+  }
+
+  .hero-slider .hero-slide .hero-content {
+    position: absolute !important;
+    z-index: 2 !important;
+    top: calc(100vw / 3 + 12px) !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 58px !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 12px 18px 8px !important;
+    box-sizing: border-box !important;
+    text-align: left !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+  }
+
+  .hero-slider .hero-slide .home-hero-title {
+    max-width: 100% !important;
+    margin: 0 0 10px !important;
+    font-size: clamp(1.45rem, 6.2vw, 1.85rem) !important;
+    line-height: 1.13 !important;
+  }
+
+  .hero-slider .hero-slide .home-hero-copy {
+    max-width: 100% !important;
+    margin: 0 0 14px !important;
+    font-size: .91rem !important;
+    line-height: 1.48 !important;
+  }
+
+  .hero-slider .hero-slide .hero-actions {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 8px !important;
+    width: 100% !important;
+  }
+
+  .hero-slider .hero-slide .hero-actions .button {
+    width: 100% !important;
+    min-height: 42px !important;
+    padding: 10px 12px !important;
+    justify-content: center !important;
+    font-size: .76rem !important;
+  }
+
+  .hero-slider .hero-slider-arrow {
+    top: auto !important;
+    bottom: 14px !important;
+    width: 36px !important;
+    height: 36px !important;
+    font-size: 1.6rem !important;
+  }
+
+  .hero-slider .hero-slider-prev { left: 14px !important; }
+  .hero-slider .hero-slider-next { right: 14px !important; }
+
+  .hero-slider .hero-slider-dots {
+    bottom: 26px !important;
+    gap: 9px !important;
+  }
+}
+</style>
+
 </head>
 
 <body class="home-page">
