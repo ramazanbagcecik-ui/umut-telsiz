@@ -9,7 +9,7 @@ DOSYALAR
 - iletisim.html    İletişim
 - style.css        Ortak tasarım ve mobil uyum
 - script.js        Mobil menü, yıl ve iletişim formu
-- images/          Logo ve fotoğraflar (site-guvenligi.webp dahil)
+- images/          Optimize edilmiş WebP fotoğraflar ve logo dosyaları
 
 GITHUB'A YÜKLEME
 1. ZIP dosyasını bilgisayarınıza çıkarın.
@@ -28,6 +28,13 @@ GÖRSEL NOTLARI
 - Yeni fotoğraf eklemek için images klasörüne dosyayı koyup ilgili HTML'deki img src yolunu güncelleyin.
 
 ÖNEMLİ
-Bu ilk inceleme sürümüdür. Yayına almadan önce telefon/WhatsApp numarasını, metinleri,
+Mobil düzen ve görsel yükleme iyileştirmeleri uygulanmış sürümdür. Yayına almadan önce telefon/WhatsApp numarasını, metinleri,
 logo görünümünü ve tüm bağlantıları tarayıcıda test edin. Adres, çalışma saatleri ve
 firma geçmişi verilmediği için bu bilgiler uydurulmamıştır.
+
+
+MOBİL VE PERFORMANS NOTLARI
+- Beş HTML sayfasında mobil görünüm ve taşma kontrolleri için ortak CSS iyileştirildi.
+- Ekran altındaki fotoğraflar lazy loading ve async decoding ile yüklenir.
+- Büyük tamir görseli WebP biçimine dönüştürülerek dosya boyutu azaltıldı.
+- Var olan metinler, sayfa bölümleri, menü bağlantıları ve iletişim bilgileri korunmuştur.

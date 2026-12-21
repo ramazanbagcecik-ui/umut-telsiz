@@ -10,186 +10,30 @@
   <style>
     .consulting-hero{padding:58px 0;background:linear-gradient(115deg,#071a31 0%,#0b4f8d 58%,#087fc4 100%);color:#fff}
     .consulting-hero .eyebrow{color:#9edcff}
-    .consulting-hero h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.12;margin:0;color:#fff}
-    .consulting-title-row{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:0 0 14px}
-    .consulting-call{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;min-height:50px;padding:13px 22px;border:1px solid #b9e7ff;border-radius:10px;background:linear-gradient(135deg,#16a5ff,#0874d1);color:#fff;font-weight:900;text-decoration:none;letter-spacing:.3px;box-shadow:0 0 10px rgba(65,185,255,.8),0 0 24px rgba(20,145,255,.55);animation:consultingCallGlow 2s ease-in-out infinite}
-    @keyframes consultingCallGlow{0%,100%{box-shadow:0 0 8px rgba(65,185,255,.65),0 0 18px rgba(20,145,255,.4)}50%{box-shadow:0 0 15px rgba(125,220,255,1),0 0 32px rgba(20,145,255,.8)}}
-    .consulting-hero p{max-width:760px;color:#fff;font-size:1.08rem;font-weight:700;line-height:1.8;margin:0}
+    .consulting-hero h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.12;margin:0 0 14px;color:#fff}
+    .consulting-hero p{max-width:760px;color:#e4eff9;font-size:1.05rem;margin:0}
     .consulting-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:38px;align-items:start}
     .consulting-copy h2{font-size:clamp(1.5rem,3vw,2rem);color:#10243b;margin:0 0 14px}
     .consulting-copy h3{font-size:1.12rem;color:#123b60;margin:26px 0 8px}
-    .consulting-copy p{color:#263d55;line-height:1.85;font-size:1.02rem;font-weight:700}
+    .consulting-copy p{color:#40536a;line-height:1.8;font-weight:600}
     .consulting-photo{margin:0 auto;background:#fff;border:1px solid #e1e8ef;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(13,39,70,.09);max-width:520px}
     .consulting-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
     .consulting-photo figcaption{padding:13px 16px;color:#52647a;font-size:.86rem;font-weight:600}
     .consulting-points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
     .consulting-point{padding:20px;border:1px solid #e0e7ef;border-radius:12px;background:#fff}
     .consulting-point h3{margin:0 0 8px;color:#123b60;font-size:1rem}
-    .consulting-point p{margin:0;font-size:.94rem;font-weight:700;color:#263d55;line-height:1.75}
-    .consulting-note{padding:18px 20px;border-left:4px solid #1688ff;background:#f1f7fc;border-radius:8px;color:#263d55;font-weight:700;line-height:1.8;margin:24px 0}
+    .consulting-point p{margin:0;font-size:.9rem;font-weight:600;color:#40536a;line-height:1.7}
+    .consulting-note{padding:18px 20px;border-left:4px solid #1688ff;background:#f1f7fc;border-radius:8px;color:#40536a;font-weight:600;line-height:1.75;margin:24px 0}
     .consulting-whatsapp{display:flex;width:100%;max-width:520px;margin:16px auto 0;min-height:50px;align-items:center;justify-content:center;gap:10px;background:#25d366;color:#fff;border:1px solid #20bd5a;border-radius:9px;padding:13px 18px;font-weight:800;text-align:center;box-shadow:0 5px 16px rgba(37,211,102,.24);animation:consultingWhatsappPulse 2.4s ease-in-out infinite}
     .consulting-whatsapp svg{width:23px;height:23px;flex:0 0 23px}
     @keyframes consultingWhatsappPulse{0%,100%{box-shadow:0 0 7px rgba(37,211,102,.28),0 0 14px rgba(37,211,102,.16)}50%{box-shadow:0 0 13px rgba(37,211,102,.72),0 0 27px rgba(37,211,102,.42)}}
-    @media(max-width:800px){.consulting-layout{grid-template-columns:1fr}.consulting-photo{max-width:520px;margin-inline:auto}.consulting-title-row{align-items:flex-start;flex-wrap:wrap}}
-    @media(max-width:560px){.consulting-hero{padding:42px 0}.consulting-points{grid-template-columns:1fr}.consulting-copy p{font-size:.98rem;line-height:1.8}.consulting-title-row{gap:14px}.consulting-call{width:100%}.consulting-photo{width:100%;max-width:100%}.consulting-whatsapp{width:100%;font-size:.92rem;padding:12px 14px}}
+    @media(max-width:800px){.consulting-layout{grid-template-columns:1fr}.consulting-photo{max-width:520px;margin-inline:auto}}
+    @media(max-width:560px){.consulting-hero{padding:42px 0}.consulting-points{grid-template-columns:1fr}.consulting-copy p{font-size:.95rem;line-height:1.75}.consulting-photo{width:100%;max-width:100%}.consulting-whatsapp{width:100%;font-size:.92rem;padding:12px 14px}}
   </style>
-
-  <style id="shared-homepage-header-style">
-    /* Diger sayfalarda ana sayfadaki ust alanla ayni logo ve menu hizasi */
-    .site-header .header-inner > .brand {
-      transform: translate(-205px, -8px) !important;
-    }
-
-    .site-header .header-inner > .brand img {
-      filter: none !important;
-    }
-
-    .site-header .main-nav a {
-      font-size: 18px !important;
-      font-weight: 700 !important;
-      line-height: 1.25;
-    }
-
-    @media (max-width: 640px) {
-      .site-header .header-inner > .brand {
-        transform: translate(-12px, -5px) !important;
-      }
-
-      .site-header .main-nav a {
-        font-size: 16px !important;
-        font-weight: 700 !important;
-      }
-    }
-  </style>
-
-
-<style id="umut-identical-header">
-  .site-header { width: 100% !important; }
-  .site-header > .container,
-  .site-header .header-inner {
-    width: min(1160px, calc(100% - 40px)) !important;
-    max-width: 1160px !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
-  }
-  .site-header .header-inner {
-    min-height: 138px !important;
-    display: flex !important;
-    flex-direction: row !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-    gap: 28px !important;
-  }
-  .site-header .header-inner > .brand {
-    display: flex !important;
-    flex: 0 0 auto !important;
-    align-items: center !important;
-    position: relative !important;
-    left: auto !important;
-    top: auto !important;
-    transform: translate(-205px, -8px) !important;
-    margin: 0 !important;
-  }
-  .site-header .header-inner > .brand img {
-    display: block !important;
-    width: 190px !important;
-    height: 132px !important;
-    max-width: none !important;
-    object-fit: contain !important;
-    filter: none !important;
-    box-shadow: none !important;
-  }
-  .site-header .main-nav {
-    display: flex !important;
-    flex: 0 1 auto !important;
-    align-items: center !important;
-    justify-content: center !important;
-    gap: clamp(18px, 2.7vw, 34px) !important;
-    position: static !important;
-    padding: 0 !important;
-    margin: 0 !important;
-    background: transparent !important;
-    border: 0 !important;
-    box-shadow: none !important;
-  }
-  .site-header .main-nav a {
-    width: auto !important;
-    padding: 12px 0 !important;
-    font-size: 18px !important;
-    line-height: 1.25 !important;
-    font-weight: 700 !important;
-  }
-  .site-header .header-whatsapp {
-    display: inline-flex !important;
-    flex: 0 0 auto !important;
-    align-items: center !important;
-    justify-content: center !important;
-  }
-  @media (max-width: 1200px) and (min-width: 641px) {
-    .site-header .header-inner {
-      gap: 16px !important;
-    }
-    .site-header .header-inner > .brand {
-      transform: translate(-110px, -8px) !important;
-    }
-    .site-header .header-inner > .brand img {
-      width: 164px !important;
-      height: 112px !important;
-    }
-    .site-header .main-nav {
-      gap: clamp(10px, 1.8vw, 18px) !important;
-    }
-    .site-header .main-nav a {
-      font-size: 16px !important;
-    }
-  }
-  @media (max-width: 640px) {
-    .site-header .header-inner {
-      width: calc(100% - 32px) !important;
-      min-height: 82px !important;
-      gap: 10px !important;
-    }
-    .site-header .header-inner > .brand {
-      transform: translate(-12px, -5px) !important;
-    }
-    .site-header .header-inner > .brand img {
-      width: 112px !important;
-      height: 76px !important;
-    }
-    .site-header .main-nav {
-      display: none !important;
-      position: absolute !important;
-      top: 100% !important;
-      left: 0 !important;
-      right: 0 !important;
-      width: auto !important;
-      align-items: flex-start !important;
-      flex-direction: column !important;
-      gap: 13px !important;
-      padding: 14px 18px 18px !important;
-      background: #fff !important;
-      border-top: 1px solid #c1c9d2 !important;
-      box-shadow: 0 10px 18px rgba(10,30,50,.12) !important;
-    }
-    .site-header .main-nav.open {
-      display: flex !important;
-    }
-    .site-header .main-nav a {
-      width: 100% !important;
-      padding: 9px 0 !important;
-      font-size: 16px !important;
-      font-weight: 700 !important;
-    }
-    .site-header .menu-toggle {
-      display: block !important;
-    }
-  }
-</style>
-
 </head>
 <body>
 <header class="site-header"><div class="container header-inner">
-  <a class="brand" href="index.html" aria-label="UMUT TELSİZ Anasayfa"><img src="images/umut-telsiz-full-logo.png" alt="UMUT TELSİZ logosu"></a>
+  <a class="brand" href="index.html" aria-label="UMUT TELSİZ Anasayfa"><img src="images/umut-telsiz-full-logo.webp" alt="UMUT TELSİZ logosu" loading="lazy" decoding="async"></a>
   <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">MENÜ</button>
   <nav class="main-nav" id="main-nav">
     <a href="index.html">Anasayfa</a><a href="hizmetler.html">Hizmetlerimiz</a><a class="active" href="danismanlik.html">Danışmanlık</a><a href="hakkimizda.html">Hakkımızda</a><a href="iletisim.html">İletişim</a>
@@ -201,10 +45,8 @@
 </div></header>
 <main>
   <section class="consulting-hero"><div class="container">
-    <div class="consulting-title-row">
-      <h1>Site Güvenliği</h1>
-      <a class="consulting-call" href="tel:+905449538815">HEMEN ARAYIN</a>
-    </div>
+    <p class="eyebrow">UMUT TELSİZ · DANIŞMANLIK</p>
+    <h1>Site Güvenliği</h1>
     <p>Toplu konut siteleri, rezidanslar ve ortak yaşam alanlarında güvenlik ihtiyaçlarının doğru belirlenmesi; giriş-çıkış kontrolü, iletişim ve operasyon süreçlerinin birlikte değerlendirilmesiyle başlar.</p>
   </div></section>
   <section class="section-space"><div class="container consulting-layout">
@@ -227,7 +69,7 @@
       <a class="button button-call glow-blue" href="iletisim.html">BİZE ULAŞIN</a>
     </article>
     <aside>
-      <figure class="consulting-photo"><img src="images/site-guvenligi.webp" alt="Modern bir konut sitesinin girişinde güvenlik görevlisi, güvenlik kulübesi ve araç geçiş bariyeri" loading="lazy"><figcaption>Site girişinde güvenlik, kontrollü geçiş ve ekip koordinasyonu.</figcaption></figure>
+      <figure class="consulting-photo"><img src="images/site-guvenligi.webp" alt="Modern bir konut sitesinin girişinde güvenlik görevlisi, güvenlik kulübesi ve araç geçiş bariyeri" loading="lazy" decoding="async"><figcaption>Site girişinde güvenlik, kontrollü geçiş ve ekip koordinasyonu.</figcaption></figure>
       <a class="consulting-whatsapp" href="https://wa.me/905449538815?text=Merhaba%2C%20site%20g%C3%BCvenli%C4%9Fi%20ve%20haberle%C5%9Fme%20%C3%A7%C3%B6z%C3%BCmleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
         <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.02 3.2A12.7 12.7 0 0 0 5.1 22.38L3.3 28.9l6.68-1.75A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-1.98 0-3.92-.53-5.62-1.54l-.4-.24-3.96 1.04 1.06-3.86-.26-.4a10.48 10.48 0 1 1 9.18 5Zm5.76-7.85c-.32-.16-1.9-.94-2.2-1.05-.3-.1-.52-.16-.74.16-.22.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.86-1.61-1.92-1.8-2.24-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.1-.21.05-.4-.03-.56-.08-.16-.74-1.78-1.01-2.44-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.4-.3.32-1.14 1.11-1.14 2.71s1.17 3.14 1.33 3.35c.16.21 2.3 3.51 5.57 4.92.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.9-.78 2.17-1.54.27-.75.27-1.4.19-1.54-.08-.14-.3-.22-.62-.38Z"/></svg>
         <span>WHATSAPP'TAN BİZE YAZIN</span>
