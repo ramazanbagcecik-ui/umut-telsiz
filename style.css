@@ -196,9 +196,9 @@ body { min-width: 320px; overflow-x: hidden; }
 }
 
 
-/* Tum sayfalarda ana sayfadaki header logo konumu; logo golgesi kapali */
+/* Tum sayfalarda logo konumu; masaustunde gorunur alanda, mobilde de korunur */
 .site-header .header-inner > .brand {
-  transform: translate(-205px, -8px) !important;
+  transform: translate(0, -8px) !important;
 }
 .site-header .header-inner > .brand img,
 .about-logo,
@@ -208,7 +208,7 @@ body { min-width: 320px; overflow-x: hidden; }
 
 @media (max-width: 640px) {
   .site-header .header-inner > .brand {
-    transform: translate(-12px, -5px) !important;
+    transform: translate(0, -5px) !important;
   }
 }
 
