@@ -9,8 +9,12 @@
   <link rel="stylesheet" href="style.css">
   <style>
     .consulting-hero{padding:58px 0;background:linear-gradient(115deg,#071a31 0%,#0b4f8d 58%,#087fc4 100%);color:#fff}
-    .consulting-hero .eyebrow{color:#9edcff}
-    .consulting-hero h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.12;margin:0 0 14px;color:#fff}
+    .consulting-hero-top{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:14px}
+    .consulting-hero h1{margin:0}
+    .consulting-call{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:13px 24px;border-radius:10px;background:linear-gradient(135deg,#22a8ff,#0874d1);border:1px solid rgba(255,255,255,.55);color:#fff;font-weight:900;letter-spacing:.04em;text-decoration:none;white-space:nowrap;box-shadow:0 0 10px rgba(80,190,255,.65),0 0 24px rgba(28,145,255,.48),inset 0 1px 0 rgba(255,255,255,.25);animation:callButtonGlow 2s ease-in-out infinite}
+    .consulting-call svg{width:20px;height:20px;flex:0 0 20px}
+    @keyframes callButtonGlow{0%,100%{box-shadow:0 0 8px rgba(80,190,255,.55),0 0 18px rgba(28,145,255,.35),inset 0 1px 0 rgba(255,255,255,.25)}50%{box-shadow:0 0 16px rgba(110,210,255,.95),0 0 34px rgba(28,145,255,.72),inset 0 1px 0 rgba(255,255,255,.35)}}
+    .consulting-hero h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.12;color:#fff}
     .consulting-hero p{max-width:760px;color:#e4eff9;font-size:1.05rem;margin:0}
     .consulting-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:38px;align-items:start}
     .consulting-copy h2{font-size:clamp(1.5rem,3vw,2rem);color:#10243b;margin:0 0 14px}
@@ -28,7 +32,7 @@
     .consulting-whatsapp svg{width:23px;height:23px;flex:0 0 23px}
     @keyframes consultingWhatsappPulse{0%,100%{box-shadow:0 0 7px rgba(37,211,102,.28),0 0 14px rgba(37,211,102,.16)}50%{box-shadow:0 0 13px rgba(37,211,102,.72),0 0 27px rgba(37,211,102,.42)}}
     @media(max-width:800px){.consulting-layout{grid-template-columns:1fr}.consulting-photo{max-width:520px;margin-inline:auto}}
-    @media(max-width:560px){.consulting-hero{padding:42px 0}.consulting-points{grid-template-columns:1fr}.consulting-copy p{font-size:.95rem;line-height:1.75}.consulting-photo{width:100%;max-width:100%}.consulting-whatsapp{width:100%;font-size:.92rem;padding:12px 14px}}
+    @media(max-width:560px){.consulting-hero{padding:42px 0}.consulting-hero-top{align-items:flex-start;flex-direction:column;gap:16px}.consulting-call{width:100%}.consulting-points{grid-template-columns:1fr}.consulting-copy p{font-size:.95rem;line-height:1.75}.consulting-photo{width:100%;max-width:100%}.consulting-whatsapp{width:100%;font-size:.92rem;padding:12px 14px}}
   </style>
 </head>
 <body>
@@ -45,8 +49,13 @@
 </div></header>
 <main>
   <section class="consulting-hero"><div class="container">
-    <p class="eyebrow">UMUT TELSİZ · DANIŞMANLIK</p>
-    <h1>Site Güvenliği</h1>
+    <div class="consulting-hero-top">
+      <h1>Site Güvenliği</h1>
+      <a class="consulting-call" href="tel:+905449538815" aria-label="UMUT TELSİZ'i hemen arayın">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.56 3.58.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.19 2.46.56 3.58a1 1 0 0 1-.25 1.01z"/></svg>
+        <span>HEMEN ARAYIN</span>
+      </a>
+    </div>
     <p>Toplu konut siteleri, rezidanslar ve ortak yaşam alanlarında güvenlik ihtiyaçlarının doğru belirlenmesi; giriş-çıkış kontrolü, iletişim ve operasyon süreçlerinin birlikte değerlendirilmesiyle başlar.</p>
   </div></section>
   <section class="section-space"><div class="container consulting-layout">
