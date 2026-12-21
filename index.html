@@ -866,6 +866,162 @@
   }
 }
 </style>
+
+<style>
+/* Mobil slider: fotoğrafın tamamını üstte göster, metni fotoğrafın altına al. */
+@media (max-width: 760px) {
+  .hero.hero-slider {
+    height: 560px !important;
+    min-height: 560px !important;
+    background: #071326;
+  }
+
+  .hero-slider .hero-slide {
+    display: block;
+  }
+
+  .hero-slider .hero-slide .hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 1;
+    object-fit: contain !important;
+    object-position: center top !important;
+    background: #071326;
+  }
+
+  .hero-slider .hero-slide .hero-shade {
+    top: 0;
+    height: calc(100vw / 3 + 12px);
+    background: linear-gradient(to bottom, rgba(7,19,38,0) 65%, #071326 100%);
+  }
+
+  .hero-slider .hero-slide .hero-content {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: calc(100vw / 3 + 28px) 18px 76px !important;
+    box-sizing: border-box;
+    text-align: left;
+  }
+
+  .hero-slider .hero-slide .home-hero-title {
+    max-width: 100%;
+    font-size: clamp(1.4rem, 6vw, 1.85rem) !important;
+    line-height: 1.15;
+  }
+
+  .hero-slider .hero-slide .home-hero-copy {
+    max-width: 100%;
+    font-size: .88rem !important;
+    line-height: 1.45;
+  }
+
+  .hero-slider .hero-slider-arrow {
+    top: auto;
+    bottom: 14px;
+  }
+
+  .hero-slider .hero-slider-dots {
+    bottom: 26px;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero.hero-slider {
+    height: 520px !important;
+    min-height: 520px !important;
+  }
+
+  .hero-slider .hero-slide .hero-content {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+}
+</style>
+
+
+<style>
+
+/* MOBİL DÜZENLEME — masaüstü kurallarına dokunulmaz */
+@media (max-width: 640px) {
+  html, body { max-width: 100%; overflow-x: hidden; }
+  .container { width: calc(100% - 30px); }
+  .site-header .header-inner { width: calc(100% - 24px); min-height: 82px; gap: 8px; }
+  .site-header .brand { flex: 0 1 auto; min-width: 0; }
+  .site-header .brand img { width: clamp(88px, 27vw, 116px); height: 76px; object-fit: contain; }
+  .site-header .header-whatsapp { min-width: 0; max-width: 45vw; white-space: normal; text-align: center; padding: 7px 8px; gap: 5px; font-size: clamp(.52rem, 2.1vw, .64rem); line-height: 1.2; }
+  .site-header .header-whatsapp svg { width: 18px; height: 18px; flex: 0 0 18px; }
+  .menu-toggle { flex: 0 0 auto; }
+  .main-nav { max-width: 100vw; }
+  .section-space { padding: 46px 0; }
+  .page-hero { padding: 34px 0 30px; }
+  .page-hero .container { min-width: 0; }
+  .page-hero h1 { overflow-wrap: anywhere; }
+  .service-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .service-card { width: 100%; min-width: 0; }
+  .service-card > img { width: 100%; height: auto; aspect-ratio: 4 / 3; max-height: 300px; padding: 10px; object-fit: contain; object-position: center; background: #f7f9fb; }
+  .service-card-body { padding: 18px; }
+  .why-us-grid { grid-template-columns: minmax(0, 1fr); }
+  .why-us-card > img, .why-us-card img { width: 100%; height: auto; max-height: 300px; aspect-ratio: 4 / 3; object-fit: contain; object-position: center; background: #f5f7fa; }
+  .brands-layout { grid-template-columns: minmax(0, 1fr); }
+  .service-feature { min-width: 0; }
+  .service-feature img { width: 100%; height: auto; max-height: 380px; object-fit: contain; object-position: center; }
+  .service-feature-repair img { aspect-ratio: auto; object-fit: contain; }
+  .contact-layout { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .contact-panel, .contact-form { width: 100%; min-width: 0; padding: 19px; }
+  .consulting-layout { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .consulting-photo { width: 100%; max-width: 100%; }
+  .consulting-photo img { width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; }
+  .about-page-hero .about-hero-image { width: 100%; max-height: 260px; height: auto; object-fit: contain; }
+  .about-copy, .consulting-copy { min-width: 0; overflow-wrap: break-word; }
+  .footer-links { gap: 12px 18px; }
+  img, video { max-width: 100%; }
+}
+@media (max-width: 380px) {
+  .site-header .header-inner { width: calc(100% - 18px); gap: 5px; }
+  .site-header .brand img { width: 84px; height: 66px; }
+  .site-header .header-whatsapp { max-width: 43vw; padding: 6px; font-size: .51rem; }
+  .menu-toggle { padding: 7px 9px; font-size: .72rem; }
+}
+
+/* Ana sayfa slider: mobilde görselin tamamı görünür */
+@media (max-width: 640px) {
+  .hero.hero-slider { min-height: 540px; height: min(76vh, 650px); }
+  .hero-slider .hero-slides, .hero-slider .hero-slide { position: absolute; inset: 0; }
+  .hero-slider .hero-slide { align-items: flex-end; }
+  .hero-slider .hero-slide .hero-image {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: contain !important; object-position: center center !important;
+    background: #061326;
+  }
+  .hero-slider .hero-slide .hero-shade {
+    background: linear-gradient(0deg, rgba(3,10,22,.94) 0%, rgba(3,10,22,.68) 34%, rgba(3,10,22,.08) 72%, rgba(3,10,22,.04) 100%);
+  }
+  .hero-slider .hero-slide .hero-content {
+    width: 100%; padding: 28px 48px 72px; align-self: flex-end;
+  }
+  .hero-slider .hero-slide .home-hero-title { font-size: clamp(1.35rem, 5.8vw, 1.9rem); line-height: 1.15; }
+  .hero-slider .hero-slide .home-hero-copy { font-size: .88rem; line-height: 1.45; }
+  .hero-slider .hero-slide .hero-actions { gap: 8px; }
+  .hero-slider .hero-slide .hero-actions .button { min-height: 40px; padding: 9px 12px; font-size: .68rem; }
+  .hero-slider .hero-slider-arrow { width: 34px; height: 34px; }
+  .hero-slider .hero-slider-prev { left: 8px; }
+  .hero-slider .hero-slider-next { right: 8px; }
+  .hero-slider .hero-slider-dots { bottom: 18px; }
+}
+@media (max-width: 420px) {
+  .hero.hero-slider { min-height: 510px; height: 74vh; }
+  .hero-slider .hero-slide .hero-content { padding: 24px 42px 66px; }
+  .hero-slider .hero-slide .home-hero-title { font-size: 1.32rem; }
+  .hero-slider .hero-slide .home-hero-copy { font-size: .82rem; }
+}
+
+</style>
 </head>
 
 <body class="home-page">
@@ -950,7 +1106,7 @@
 
         <article class="hero-slide" aria-hidden="true">
           <img class="hero-image hero-image-site-security"
-               src="images/slider-site-guvenligi.webp"
+               src="images/slider-site-guvenligi-v2.webp"
                alt="Site girişinde görev yapan, telsiz kullanan ve araç altı kontrol aynasıyla devriye yapan yüzleri görünmeyen güvenlik görevlileri"
                loading="lazy" width="2170" height="725" decoding="async">
           <div class="hero-shade"></div>
