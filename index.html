@@ -868,18 +868,79 @@
 </style>
 
 <style>
-/* Mobilde 4. slaytın yeni görselini önbelleğe takılmadan ve doğru kadrajla göster. */
+/* Mobil slider: fotoğrafın tamamını üstte göster, metni fotoğrafın altına al. */
 @media (max-width: 760px) {
-  .hero-slider .hero-slide .hero-image-site-security {
-    object-fit: cover !important;
-    object-position: 52% center !important;
+  .hero.hero-slider {
+    height: 560px !important;
+    min-height: 560px !important;
+    background: #071326;
+  }
+
+  .hero-slider .hero-slide {
+    display: block;
+  }
+
+  .hero-slider .hero-slide .hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 1;
+    object-fit: contain !important;
+    object-position: center top !important;
+    background: #071326;
+  }
+
+  .hero-slider .hero-slide .hero-shade {
+    top: 0;
+    height: calc(100vw / 3 + 12px);
+    background: linear-gradient(to bottom, rgba(7,19,38,0) 65%, #071326 100%);
+  }
+
+  .hero-slider .hero-slide .hero-content {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: calc(100vw / 3 + 28px) 18px 76px !important;
+    box-sizing: border-box;
+    text-align: left;
+  }
+
+  .hero-slider .hero-slide .home-hero-title {
+    max-width: 100%;
+    font-size: clamp(1.4rem, 6vw, 1.85rem) !important;
+    line-height: 1.15;
+  }
+
+  .hero-slider .hero-slide .home-hero-copy {
+    max-width: 100%;
+    font-size: .88rem !important;
+    line-height: 1.45;
+  }
+
+  .hero-slider .hero-slider-arrow {
+    top: auto;
+    bottom: 14px;
+  }
+
+  .hero-slider .hero-slider-dots {
+    bottom: 26px;
   }
 }
-@media (max-width: 640px) {
-  .hero.hero-slider { height: 390px !important; min-height: 390px !important; }
-}
+
 @media (max-width: 420px) {
-  .hero.hero-slider { height: 360px !important; min-height: 360px !important; }
+  .hero.hero-slider {
+    height: 520px !important;
+    min-height: 520px !important;
+  }
+
+  .hero-slider .hero-slide .hero-content {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
 }
 </style>
 
