@@ -611,24 +611,6 @@
     }
 
 
-    /* Header logosu: hafif yukarı ve sola hizalama */
-    .site-header .header-inner > .brand {
-      position: relative;
-      left: -10px;
-      top: -6px;
-      align-self: center;
-      display: flex;
-      align-items: center;
-      flex: 0 0 auto;
-    }
-
-    .site-header .header-inner > .brand img {
-      display: block;
-      max-width: min(100%, 245px);
-      height: auto;
-      object-fit: contain;
-    }
-
     /* Satış ve teknik servis görselleri: her ekranda eşit ölçü */
     .brands-layout .service-feature img {
       display: block;
@@ -789,32 +771,6 @@
     }
 
 
-    /* Son hizalama: kartlar arasında daha ferah boşluk ve logo konumu */
-    .service-pair-grid {
-      column-gap: clamp(34px, 5vw, 64px);
-      row-gap: 34px;
-    }
-
-    .service-pair-card {
-      margin: 0;
-    }
-
-    .site-header .header-inner > .brand {
-      left: -22px;
-      top: -12px;
-    }
-
-    @media (max-width: 640px) {
-      .service-pair-grid {
-        row-gap: 28px;
-      }
-
-      .site-header .header-inner > .brand {
-        left: -10px;
-        top: -5px;
-      }
-    }
-
 
     /* Neden bizi tercih etmelisiniz? kutusu: metalik mavi, belirgin yazı */
     .why-us .section-heading p.why-us-intro {
@@ -833,20 +789,6 @@
         inset 0 -2px 5px rgba(0,25,50,.18);
     }
 
-    /* Logo: üst kenara ve sol tarafa daha yakın */
-    .site-header .header-inner > .brand {
-      left: -30px;
-      top: -16px;
-    }
-
-    @media (max-width: 640px) {
-      .site-header .header-inner > .brand {
-        left: -14px;
-        top: -8px;
-      }
-    }
-
-
     /* Metalik mavi kutu: belirgin beyaz yazı ve ince kontur */
     .why-us .section-heading p.why-us-intro {
       background:
@@ -862,40 +804,6 @@
         0 9px 22px rgba(7, 56, 94, .24),
         inset 0 1px 0 rgba(255,255,255,.48),
         inset 0 -3px 7px rgba(0,25,50,.2);
-    }
-
-    /* Logo: sol üst köşeye daha fazla yaklaştır ve yukarı taşı */
-    .site-header .header-inner > .brand {
-      transform: translate(-42px, -24px);
-    }
-
-    @media (max-width: 640px) {
-      .site-header .header-inner > .brand {
-        transform: translate(-17px, -10px);
-      }
-    }
-
-
-    /* Üst menü yazıları: masaüstünde 18px */
-    .site-header .main-nav a {
-      font-size: 18px !important;
-      line-height: 1.25;
-      font-weight: 600;
-    }
-
-    /* Logo: işaretlenen sol üst konuma taşı */
-    .site-header .header-inner > .brand {
-      transform: translate(-205px, -8px) !important;
-    }
-
-    @media (max-width: 640px) {
-      .site-header .main-nav a {
-        font-size: 16px !important;
-      }
-
-      .site-header .header-inner > .brand {
-        transform: translate(-12px, -5px) !important;
-      }
     }
 
   </style>
