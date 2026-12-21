@@ -817,6 +817,55 @@
     }
 
   </style>
+<style>
+/* Mobilde ana sayfa slider'ını daha kompakt tut; masaüstü görünümüne dokunma. */
+@media (max-width: 640px) {
+  .hero.hero-slider {
+    height: 390px !important;
+    min-height: 390px !important;
+  }
+  .hero-slider .hero-slide .hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+  }
+  .hero-slider .hero-slide .hero-content {
+    padding: 38px 18px 72px !important;
+  }
+  .hero-slider .hero-slide .home-hero-title {
+    font-size: clamp(1.45rem, 6vw, 1.85rem) !important;
+    line-height: 1.12;
+    margin-bottom: 10px;
+  }
+  .hero-slider .hero-slide .home-hero-copy {
+    font-size: .88rem !important;
+    line-height: 1.45;
+    margin-bottom: 14px;
+  }
+  .hero-slider .hero-slide .hero-actions { gap: 8px; }
+  .hero-slider .hero-slide .hero-actions .button {
+    min-height: 38px;
+    padding: 9px 12px;
+    font-size: .68rem;
+  }
+}
+@media (max-width: 420px) {
+  .hero.hero-slider {
+    height: 360px !important;
+    min-height: 360px !important;
+  }
+  .hero-slider .hero-slide .hero-content {
+    padding: 32px 16px 68px !important;
+  }
+  .hero-slider .hero-slide .home-hero-title {
+    font-size: 1.42rem !important;
+  }
+  .hero-slider .hero-slide .home-hero-copy {
+    font-size: .82rem !important;
+  }
+}
+</style>
 </head>
 
 <body class="home-page">
@@ -902,8 +951,8 @@
         <article class="hero-slide" aria-hidden="true">
           <img class="hero-image hero-image-site-security"
                src="images/slider-site-guvenligi.webp"
-               alt="Site çevresinde devriye gezen güvenlik görevlisi"
-               loading="lazy" width="576" height="384" decoding="async">
+               alt="Site girişinde görev yapan, telsiz kullanan ve araç altı kontrol aynasıyla devriye yapan yüzleri görünmeyen güvenlik görevlileri"
+               loading="lazy" width="2170" height="725" decoding="async">
           <div class="hero-shade"></div>
           <div class="container hero-content">
             <h2 class="home-hero-title">Site Güvenliği Hizmetleri</h2>
