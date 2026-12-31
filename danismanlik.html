@@ -23,6 +23,11 @@
     .consulting-photo{margin:0 auto;background:#fff;border:1px solid #e1e8ef;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(13,39,70,.09);max-width:520px}
     .consulting-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
     .consulting-photo figcaption{padding:13px 16px;color:#52647a;font-size:.86rem;font-weight:600}
+    .consulting-image-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0 24px}
+    .consulting-gallery-photo{margin:0;min-width:0;border:1px solid #e1e8ef;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 8px 22px rgba(13,39,70,.08)}
+    .consulting-gallery-photo img{display:block;width:100%;height:220px;object-fit:cover;object-position:center}
+    @media(max-width:560px){.consulting-image-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 20px}.consulting-gallery-photo img{height:clamp(115px,34vw,170px);object-fit:cover}}
+
     .consulting-points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
     .consulting-point{padding:20px;border:1px solid #e0e7ef;border-radius:12px;background:#fff}
     .consulting-point h3{margin:0 0 8px;color:#123b60;font-size:1rem}
@@ -114,9 +119,6 @@
 </div></header>
 <main>
   <section class="consulting-hero"><div class="container">
-    <figure class="consulting-mobile-hero-photo">
-      <img src="images/guard-entrance-24ss.webp" alt="Özel güvenlik görevlisi ve araç geçiş bariyeri" loading="eager" decoding="async">
-    </figure>
     <div class="consulting-hero-top">
       <h1>Site Güvenliği</h1>
       <a class="consulting-call" href="tel:+905449538815" aria-label="UMUT TELSİZ'i hemen arayın">
@@ -133,6 +135,15 @@
   <section class="section-space"><div class="container consulting-layout">
     <article class="consulting-copy">
       <h2>Site Güvenliği Hakkında</h2>
+      <div class="consulting-image-gallery" aria-label="Site güvenliği görselleri">
+        <figure class="consulting-gallery-photo">
+          <img src="images/site-guvenligi.webp" alt="Modern bir konut sitesinin girişinde güvenlik görevlisi, güvenlik kulübesi ve araç geçiş bariyeri" loading="lazy" decoding="async">
+        </figure>
+        <figure class="consulting-gallery-photo">
+          <img src="images/guard-entrance-24ss.webp" alt="Özel güvenlik görevlisi ve araç geçiş bariyeri" loading="lazy" decoding="async">
+        </figure>
+      </div>
+
       <p>Site güvenliği, yalnızca bina girişinde kontrol sağlanmasından ibaret değildir. Ziyaretçi ve araç girişlerinin düzenlenmesi, ortak alanların gözetimi, acil durum iletişimi ve görevli ekiplerin koordinasyonu bir bütün olarak ele alınmalıdır.</p>
       <p>Her yaşam alanının büyüklüğü, giriş sayısı, ziyaretçi yoğunluğu ve fiziksel yerleşimi farklıdır. Bu nedenle güvenlik planı hazırlanırken sitenin ihtiyaçları, riskli noktaları ve günlük kullanım düzeni dikkate alınmalıdır.</p>
       <h3>Güvenlik planlamasında değerlendirilen başlıklar</h3>
@@ -151,7 +162,6 @@
 
     </article>
     <aside>
-      <figure class="consulting-photo"><img src="images/site-guvenligi.webp" alt="Modern bir konut sitesinin girişinde güvenlik görevlisi, güvenlik kulübesi ve araç geçiş bariyeri" loading="lazy" decoding="async"><figcaption>Site girişinde güvenlik, kontrollü geçiş ve ekip koordinasyonu.</figcaption></figure>
       <a class="consulting-whatsapp" href="https://wa.me/905449538815?text=Merhaba%2C%20site%20g%C3%BCvenli%C4%9Fi%20ve%20haberle%C5%9Fme%20%C3%A7%C3%B6z%C3%BCmleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
         <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.02 3.2A12.7 12.7 0 0 0 5.1 22.38L3.3 28.9l6.68-1.75A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-1.98 0-3.92-.53-5.62-1.54l-.4-.24-3.96 1.04 1.06-3.86-.26-.4a10.48 10.48 0 1 1 9.18 5Zm5.76-7.85c-.32-.16-1.9-.94-2.2-1.05-.3-.1-.52-.16-.74.16-.22.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.86-1.61-1.92-1.8-2.24-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.1-.21.05-.4-.03-.56-.08-.16-.74-1.78-1.01-2.44-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.4-.3.32-1.14 1.11-1.14 2.71s1.17 3.14 1.33 3.35c.16.21 2.3 3.51 5.57 4.92.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.9-.78 2.17-1.54.27-.75.27-1.4.19-1.54-.08-.14-.3-.22-.62-.38Z"/></svg>
         <span>WHATSAPP'TAN BİZE YAZIN</span>
